@@ -2,6 +2,222 @@
   {
     "type": "item",
     "category": "Bhakti",
+    "title": "मन की शांति और सच्ची आराधना",
+    "content": "सच्ची भक्ति वह है जो मनुष्य के भीतर करुणा, संयम और शांति का संचार करे। जब हम बाहरी दिखावे से दूर होकर अपने अंतःकरण में झांकते हैं, तो हमें ईश्वरीय उपस्थिति का अनुभव होता है। नियमित ध्यान और सकारात्मक सोच से जीवन को सही दिशा मिलती है।",
+    "keywords": [
+      "भक्ति",
+      "शांति",
+      "आराधना",
+      "सकारात्मकता"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-07T06:10:02.270Z"
+  },
+  {
+    "type": "item",
+    "category": "Bhajan",
+    "title": "जीवन की हर सुबह नई राह दिखाए",
+    "content": "हे प्रभु, तेरी कृपा से हर सुबह नया उजाला लाती है। राहों के अंधकार छंट जाते हैं जब मन में तेरी ज्योति जगमगाती है। हर सांस में तेरा सिमरन हो, यही जीवन की प्रार्थना है।",
+    "keywords": [
+      "भजन",
+      "प्रार्थना",
+      "सुबह",
+      "ईश्वर"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-07T06:10:02.270Z"
+  },
+  {
+    "type": "item",
+    "category": "Kirtan",
+    "title": "मिलकर गाएं प्रभु का गुणगान",
+    "content": "आओ मिलकर प्रभु के चरणों में सुर मिलाएं। कीर्तन के इस पावन आंचल में सारे दुख भूल जाएं। प्रेम और सद्भाव का यह संदेश घर-घर तक पहुंचाएं, ताल से ताल मिलाकर हरि नाम का गान करें।",
+    "keywords": [
+      "कीर्तन",
+      "गुणगान",
+      "संगीत",
+      "भक्ति"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-07T06:10:02.270Z"
+  },
+  {
+    "type": "item",
+    "category": "Shayari",
+    "title": "सफर और उम्मीद की बातें",
+    "content": "वक़्त की रफ्तार से चल, मंजिलों की तलाश कर। अंधेरों से मत डर, अपनी रोशनी खुद आबाद कर। हर कदम पर नई सीख मिलती है इस सफर में, बस हौसलों को अपने बुलंद यार रख।",
+    "keywords": [
+      "शायरी",
+      "सफर",
+      "उम्मीद",
+      "जिंदगी"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-07T06:10:02.270Z"
+  },
+  {
+    "type": "item",
+    "category": "Dialogues",
+    "title": "जीत और संघर्ष के बोल",
+    "content": "फसलों के पकने का इंतज़ार करने से पहले खेत में मेहनत का बीज बोना पड़ता है। किस्मत सिर्फ उन्हें गले लगाती है जो पसीना बहाने से कभी नहीं डरते।",
+    "keywords": [
+      "संवाद",
+      "मेहनत",
+      "संघर्ष",
+      "प्रेरणा"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-07T06:10:02.270Z"
+  },
+  {
+    "type": "item",
+    "category": "Knowledge",
+    "title": "समय प्रबंधन के आसान और प्रभावी तरीके",
+    "content": "दैनिक जीवन में समय का सही प्रबंधन करने से तनाव कम होता है और उत्पादकता बढ़ती है। अपने दिन के जरूरी कामों की एक सूची (To-Do List) बनाएं और प्राथमिकता के आधार पर उन्हें पूरा करें। छोटे ब्रेक लेने से मानसिक ताजगी बनी रहती है।",
+    "keywords": [
+      "ज्ञान",
+      "समय प्रबंधन",
+      "उत्पादकता",
+      "तनाव मुक्ति"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-07T06:10:02.270Z"
+  },
+  {
+    "type": "item",
+    "category": "Blogs",
+    "title": "डिजिटल युग में मानसिक संतुलन कैसे बनाए रखें",
+    "content": "आज की भागदौड़ भरी जिंदगी में स्क्रीन टाइम लगातार बढ़ रहा है, जिसका सीधा असर हमारे मानसिक स्वास्थ्य पर पड़ता है। डिजिटल डिटॉक्स अपनाना और प्रकृति के बीच समय बिताना मानसिक शांति पाने का एक बेहतरीन तरीका है। रोज कुछ समय बिना गैजेट्स के बिताएं।",
+    "keywords": [
+      "ब्लॉग",
+      "मानसिक स्वास्थ्य",
+      "डिजिटल डिटॉक्स",
+      "जीवनशैली"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-07T06:10:02.270Z"
+  },
+  {
+    "type": "item",
+    "category": "AI",
+    "title": "दैनिक कार्यों को आसान बनाने में AI का उपयोग",
+    "content": "आर्टिफिशियल इंटेलिजेंस (AI) आज हमारे रोजमर्रा के काम जैसे ईमेल लिखना, नोट्स व्यवस्थित करना और भाषा अनुवाद को बहुत आसान बना रहा है। इसे एक मददगार सहायक के रूप में इस्तेमाल करके हम अपने काम को अधिक कुशलता से पूरा कर सकते हैं।",
+    "keywords": [
+      "एआई",
+      "तकनीक",
+      "दैनिक उपयोग",
+      "उत्पादकता"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-07T06:10:02.270Z"
+  },
+  {
+    "type": "item",
+    "category": "Jokes",
+    "title": "हंसी-मजाक के पल",
+    "content": "टीचर: बच्चों, बताओ कल की छुट्टी क्यों है? छात्र: सर, क्योंकि कल पिछला दिन नहीं बल्कि नया दिन है! टीचर हैरान होकर छात्र को देखता रह गया।",
+    "keywords": [
+      "चुटीले जोक्स",
+      "हास्य",
+      "मनोरंजन",
+      "हंसी"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-07T06:10:02.270Z"
+  },
+  {
+    "type": "item",
+    "category": "Gaming",
+    "title": "ऑनलाइन गेमिंग में टीम वर्क का महत्व",
+    "content": "मल्टीप्लेयर गेम्स में जीत हासिल करने के लिए केवल व्यक्तिगत कौशल ही काफी नहीं है, बल्कि टीम के सदस्यों के बीच बेहतर तालमेल और संवाद होना भी उतना ही जरूरी है। सही रणनीति बनाकर खेलने से हर चुनौती आसान हो जाती है।",
+    "keywords": [
+      "गेमिंग",
+      "टीम वर्क",
+      "रणनीति",
+      "युग"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-07T06:10:02.270Z"
+  },
+  {
+    "type": "item",
+    "category": "Vlogs",
+    "title": "वीकेंड रूटीन और प्रकृति के बीच एक दिन",
+    "content": "अपने नए व्लॉग में हम शहर की भागदौड़ से दूर एक शांत वीकेंड बिताने के तरीकों पर चर्चा कर रहे हैं। सुबह की सैर, घर का बना ताजा नाश्ता और शाम को किताब पढ़ने का अनुभव आपके वीडियो को एक सुकून भरा रूप दे सकता है।",
+    "keywords": [
+      "व्लॉग",
+      "वीकेंड",
+      "रूटीन",
+      "कंटेंट आइडिया"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-07T06:10:02.270Z"
+  },
+  {
+    "type": "item",
+    "category": "News",
+    "title": "उत्तर भारत में ठंड और शीतलहर का असर तेज",
+    "content": "जम्मू-कश्मीर और हिमाचल प्रदेश में हुई बर्फबारी के कारण मैदानी इलाकों में शीतलहर का असर बढ़ने लगा है। उत्तर प्रदेश और बिहार समेत कई राज्यों में न्यूनतम तापमान में गिरावट दर्ज की गई है, जिससे ठंड बढ़ गई है। मौसम विभाग ने आगे भी मौसम में बदलाव की संभावना जताई है।",
+    "keywords": [
+      "समाचार",
+      "ठंड",
+      "बर्फबारी",
+      "मौसम"
+    ],
+    "sourceNote": "Summary based on supplied news source; verify before relying on it.",
+    "sourceTitle": "जम्मू-कश्मीर, हिमाचल में बर्फबारी से शीतलहर: यूपी-बिहार में सर्दी बढ़ी, पारा 10°C; राजस्थान में दो दिन बाद ब... - Dainik Bhaskar",
+    "sourcePublisher": "Dainik Bhaskar",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSXIzbG5oeFFJS2JIUDdTTVVTZzkzUW9xazdReVNkZjFkbTJVTHFrblFmMlpIMDc2MFVPT05lbDZEYXBDcTNEVGl2Ml9obVZTSnl4TldUX2VyQmZhQ193TV9RLXdDdVpSUnFnaFVDQzFLNlFWMUtuakluNGl3OHJxRHpkYmdITlg0V0JsaEU4QnhoOWZjN1RhNGlMZHNnRTJyaWdiOU01UklzOTFJWlN6VnZtbElCOGc0S2fSAb8BQVVfeXFMUDE1aUdrc0VQbVNmaEthVFQ0eVdLS0tsaGR5R1RJR0VBNnZMZk1kVTl3N3dqa2NMTDNkc1lJTnZrS1ZjeXp0NXgyc2IzOGlYLVRZOHRTLWJ5am02S1JrcUxnVm8tTkFlWVJLTDJLVzlwdkxpbkhaRjNPQzNuSmhXSlBNaGo2Q1A0VHdvcnRtekhFTVpfUWZzWlliRmdCZmpoRDQ4T1ZQaWlwLUlWRzJVS0dvLVhfUXAwWkFlTUVSMFU?oc=5",
+    "sourceDate": "2026-12-06T23:35:00.000Z",
+    "generatedAt": "2026-12-07T06:10:02.270Z"
+  },
+  {
+    "type": "item",
+    "category": "Bhakti",
     "title": "मन की शांति का मार्ग",
     "content": "सच्चੀ भक्ति वही है जो मन में शांति और दूसरों के प्रति दया का भाव जगाए। ईश्वर की आराधना केवल कर्मकांड नहीं, बल्कि अपने भीतर झाँकने और स्वयं को बेहतर इंसान बनाने का एक माध्यम है। जब हम अहंकार को त्यागकर जीवन में करुणा अपनाते हैं, तो हर पल परमात्मा की उपस्थिति का अनुभव होने लगता है।",
     "keywords": [
@@ -730,25 +946,6 @@
   },
   {
     "type": "item",
-    "category": "Knowledge",
-    "title": "समय प्रबंधन के आसान और प्रभावी तरीके",
-    "content": "दैनिक जीवन में समय का सही उपयोग करने से तनाव कम होता है और उत्पादकता बढ़ती है। अपने दिन की शुरुआत करने से पहले जरूरी कार्यों की एक सूची (To-Do List) बनाएं। सबसे महत्वपूर्ण कार्यों को पहले पूरा करें और सोशल मीडिया या अन्य विचलित करने वाली चीजों से निश्चित समय के लिए दूरी बनाएं। नियमित अंतराल पर छोटे विश्राम लेना भी दिमाग को तरोताजा रखता है।",
-    "keywords": [
-      "सामान्य ज्ञान",
-      "समय प्रबंधन",
-      "उत्पादकता",
-      "जीवनशैली",
-      "टिप्स"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-05T23:49:57.388Z"
-  },
-  {
-    "type": "item",
     "category": "Blogs",
     "title": "किताबें पढ़ने की आदत कैसे विकसित करें",
     "content": "आज की भागदौड़ भरी जिंदगी में किताबों के लिए समय निकालना कठिन लग सकता है, लेकिन किताबें पढ़ने से हमारे मानसिक विकास को एक नई दिशा मिलती है। शुरुआत करने के लिए रोजाना केवल 10 से 15 पन्ने पढ़ने का लक्ष्य रखें। अपनी पसंद के विषय जैसे कहानी, इतिहास या विज्ञान से शुरुआत करें। धीरे-धीरे यह आपकी दिनचर्या का एक खूबसूरत हिस्सा बन जाएगी।",
@@ -860,24 +1057,6 @@
     "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mVnBSZ0ZRUDAxS25CaEVlVThmalJZa2FjU0RxQThCZnlDbkRrWHgwdDB6bXZscUxuaWg1Z3JVTVl1Sk5TM0k2ei1iNzNiUFFQSk9kcFVHZzgzMzNf0gFiQVVfeXFMUGZNTFp3bk1EM0hTQjlhNEZVcUpaZkc4UzlNeFlWaEtQMTRBamVDQ2lLOGJuT2RoeFBJOWE1Mkw5cjhLTTJzcjVMM0l0Y2doWDkzUzJsNmowSGhqYmFSNXExY2c?oc=5",
     "sourceDate": "2026-12-05T10:12:46.000Z",
     "generatedAt": "2026-12-05T23:49:57.388Z"
-  },
-  {
-    "type": "item",
-    "category": "Bhakti",
-    "title": "मन की शांति और सच्ची आराधना",
-    "content": "सच्ची भक्ति किसी दिखावे की मोहताज नहीं होती। जब मन में पारदर्शिता और दूसरों के प्रति करुणा का भाव होता है, तब ईश्वर की वास्तविक उपस्थिति का अनुभव होने लगता है। अपने दैनिक जीवन में सकारात्मकता बनाए रखना ही सबसे बड़ी पूजा है।",
-    "keywords": [
-      "भक्ति",
-      "मन की शांति",
-      "ईश्वर",
-      "सकारात्मकता"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-05T15:25:45.380Z"
   },
   {
     "type": "item",
@@ -1991,24 +2170,6 @@
       "ज्ञान",
       "समय प्रबंधन",
       "उत्पादकता",
-      "जीवन शैली"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-11-30T06:07:03.517Z"
-  },
-  {
-    "type": "item",
-    "category": "Blogs",
-    "title": "डिजिटल युग में मानसिक संतुलन कैसे बनाए रखें",
-    "content": "आज का दौर तकनीक और सोशल मीडिया से घिरा हुआ है। हर समय ऑनलाइन रहने से मानसिक तनाव बढ़ सकता है। अपने दिन में से कुछ समय ऐसा निकालें जब स्क्रीन से पूरी तरह दूरी हो। प्रकृति के पास बैठें, किताबें पढ़ें और अपनों से खुलकर बात करें। डिजिटल डिटॉक्स मानसिक स्वास्थ्य के लिए बहुत जरूरी है।",
-    "keywords": [
-      "ब्लॉग",
-      "मानसिक स्वास्थ्य",
-      "डिजिटल डिटॉक्स",
       "जीवन शैली"
     ],
     "sourceNote": "Original AI-generated content",
@@ -4987,24 +5148,6 @@
   },
   {
     "type": "item",
-    "category": "Kirtan",
-    "title": "मिलकर गाएं प्रभु का गुणगान",
-    "content": "आइए मिलकर सब कीर्तन करें, हरि नाम का स्मरण करें। ताल से ताल मिले जब भक्तों की टोली, जीवन में भर जाए खुशियों कीोली। प्रेम भाव से भर जाए सबका अंतस, गूंजे चारों दिशाओं में यह सुंदर मंत्र।",
-    "keywords": [
-      "कीर्तन",
-      "भक्ति संगीत",
-      "हरि नाम",
-      "सामूहिक गान"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-11-16T04:42:58.715Z"
-  },
-  {
-    "type": "item",
     "category": "Dialogues",
     "title": "मेहनत और किस्मत की लड़ाई",
     "content": "किस्मत के भरोसे बैठने वाले सिर्फ इंतजार करते रह जाते हैं, और मेहनत करने वाले अपनी किस्मत की लकीरें खुद लिख देते हैं।",
@@ -5335,151 +5478,5 @@
     "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZ2FsaFl2MVdlQVNiQ3BuNTlaTlRMc3FQTzdYOEtuS0U5WGF0bWo2MFRuNlNjSkVaUHZKY0FBSGNycWNSTHBEdTdkRk5OeE1JdHFOMEVDYkNOcUpxZXhJSVd2eVhEdjRrMExpZGVpam9nOW9aaDR2U0lyUm1NVG9vLUpnLWN2ZEJvVzQ2NjgzRkE5RXJCOFBabmV6MDlFOFBBcWNsWEljNHBCcWlDV1RsY2MtdzNRMlZBcnJfd3d1dWY4Yk9LRHhz0gHMAUFVX3lxTE45bjBvRC1WQndadWhDUUZxOTZUaElRRVhYaHhRX2N6elBoU3YwRGJ3Z2N3cXhxMUljZ0VQc0ZwWGlMT1o3RXF1eWkyTVpBa2tWblo3cGVmbHBMNGhtWC1ELU9fa2VpWlNPbW9FUEN6WVpnZzNDUmlTMU9TYTBoNW5teVdFUXZwQzlrVzJ4MmtBdGhHcDZWNklBM3ctb2h3S0IwY1BId0JYMEIwdUUzcVAyd3Z2LVFxMWtRc0pGSC1pTVN1LTFGOGk3amdoWQ?oc=5",
     "sourceDate": "2026-11-15T13:18:36.000Z",
     "generatedAt": "2026-11-15T13:25:41.693Z"
-  },
-  {
-    "type": "item",
-    "category": "Bhajan",
-    "title": "हे प्रभू, राह दिखाओ",
-    "content": "अंधेरी इस दुनिया में तू ही मेरा उजाला है, भटके हुए मुसाफिर को तूने ही संभाला है। चरणों में तेरे झुककर, मिलती है रूह को राहत, हे प्रभू मेरे जीवन में, भर दो नई सी चाहत।",
-    "keywords": [
-      "भजन",
-      "प्रभु",
-      "ईश्वर",
-      "गीत"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-11-14T12:57:00.903Z"
-  },
-  {
-    "type": "item",
-    "category": "Shayari",
-    "title": "वक्त की रवानी",
-    "content": "वक़्त के हर मोड़ पर कुछ नया सिखाया है, ठोकरों ने ही हमें चलना सिखाया है। उम्मीदों के दीये जलाए रखना ज़िंदा, अंधेरों ने ही उजाले का मोल बताया है।",
-    "keywords": [
-      "शायरी",
-      "जिंदगी",
-      "प्रेरणा",
-      "हिंदी शायरी"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-11-14T12:57:00.903Z"
-  },
-  {
-    "type": "item",
-    "category": "Dialogues",
-    "title": "संघर्ष का मूल्य",
-    "content": "जीत और हार तो रास्ते के पड़ाव हैं, असली खिलाड़ी वही है जो हर मुश्किल हालात में भी मैदान छोड़कर नहीं भागता। मेहनत पर भरोसा रखो, किस्मत अपने आप रास्ता बना लेगी।",
-    "keywords": [
-      "संवाद",
-      "डायलॉग",
-      "प्रेरणा",
-      "संघर्ष"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-11-14T12:57:00.903Z"
-  },
-  {
-    "type": "item",
-    "category": "Jokes",
-    "title": "समझदार छात्र",
-    "content": "शिक्षक: संता, अगर तुम्हें इतिहास का कोई पन्ना याद करना हो, तो सबसे आसान तरीका क्या है? संता: सर, पन्ना फाड़कर किताब बंद कर दो, इतिहास अपने आप दिमाग से निकल जाएगा! (हंसिए और मुस्कुराइए)",
-    "keywords": [
-      "चुटीले",
-      "jokes",
-      "हास्य",
-      "मनोरंजन"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-11-14T12:57:00.903Z"
-  },
-  {
-    "type": "item",
-    "category": "Vlogs",
-    "title": "वीकेंड ट्रैवल व्लॉग के लिए बेहतरीन विषय",
-    "content": "यदि आप एक नया व्लॉग शुरू करने की सोच रहे हैं, तो अपने शहर के किसी ऐतिहासिक स्थल या स्थानीय बाजार की सैर से शुरुआत करें। लोगों से बातचीत करें, वहां का खान-पान दिखाएं और अपनी यात्रा का वास्तविक अनुभव दर्शकों के साथ साझा करें।",
-    "keywords": [
-      "व्लॉग",
-      "वीडियो आइडिया",
-      "यात्रा",
-      "कंटेंट क्रिएशन"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-11-14T12:57:00.903Z"
-  },
-  {
-    "type": "item",
-    "category": "News",
-    "title": "भारत-अमेरिका ट्रेड डील को लेकर विदेश मंत्री एस. जयशंकर का बड़ा बयान",
-    "content": "विदेश मंत्री एस. जयशंकर ने भारत-अमेरिका ट्रेड डील के संदर्भ में एक बड़ा अपडेट देते हुए कहा है कि इस ट्रेड डील से जुड़े ज्यादातर मुद्दे सुलझ चुके हैं और इस पर जल्द ही आगे की घोषणा हो सकती है।",
-    "keywords": [
-      "समाचार",
-      "भारत-अमेरिका",
-      "एस जयशंकर",
-      "ट्रेड डील"
-    ],
-    "sourceNote": "Summary based on supplied news source; verify before relying on it.",
-    "sourceTitle": "भारत-अमेरिका ट्रेड डील कब होगी फाइनल? एस. जयशंकर ने दिया बड़ा अपडेट - ABP News",
-    "sourcePublisher": "ABP News",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUDk1LUlvR1ZJRUs0X3BLa1VKNm5wLUxZVElsSUh2YjBaSGZ0V1B4LW5GYUZvQlNIZndTOXRzZ3BJZjUxZFpibnNwaUNKZk1Udm5RRnpfQWR0UWc1WkRZcWp5RGpuanJiTVVSZHYycjN2ZDF5STZCTXNBMU9MYy01cmR4ZlJlNG9pUXRXS2ZxendRWTNpV2RYdzRidzR3NlJwR05OZHh2dEZ5Z2hneWhYZTJCONIBuAFBVV95cUxNM09BRjNhUlNMazNwSllqU1NfMkloU2UwWDltNmd3NlVhWEQzY01MYVM2MkJrOXdrc1ZQVUlNVTdTRlZ1SzhiOXhJZFBSdTU1ZWNVb1JuZ1pKcGNzVV9GMnM4NTJFUl9kem9YQ2dPemtBV3ozWjB3NTJvMTlqUFZVaFJsQXN1VGJrRmlJcnprbnktdUQ3cmtXYVFwdXdmXzJoU0dnam8xcmU5ZnFEaEx0dHAxYlBCUmFJ?oc=5",
-    "sourceDate": "2026-11-14T06:06:59.000Z",
-    "generatedAt": "2026-11-14T12:57:00.903Z"
-  },
-  {
-    "type": "item",
-    "category": "Bhajan",
-    "title": "नया सवेरा लाए राम नाम",
-    "content": "उठ जा बंदा ले ले प्रभु का नाम, जीवन का हर पल है बड़ा ही महान। सूरज की किरणें फैलाएं उजाला, हर संकट को हर ले डमरू वाला। जप ले मनवा सांचा नाम, यही है जीवन का सच्चा विश्राम। प्रेम से गाओ प्रभु की महिमा, मिट जाएगी मन की सारी गरिमा।",
-    "keywords": [
-      "भजन",
-      "प्रभु महिमा",
-      "नाम जप",
-      "सुबह की वंदना",
-      "भक्ति गीत"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-11-14T04:53:41.220Z"
-  },
-  {
-    "type": "item",
-    "category": "Kirtan",
-    "title": "मिलकर गाएं संकीर्तन के सुर",
-    "content": "आओ मिलकर गाएं हरि गुण गाथा, जिससे सुधर जाए हर प्राणी की नाता। ताली बजाओ और मंजीरा बजाओ, प्रेम रस में सब डूब जाओ। कीर्तन की ध्वनि से गूंज उठे कोना-कोना, पावन हो जाए ये जीवन का सोना।",
-    "keywords": [
-      "कीर्तन",
-      "संकीर्तन",
-      "भक्ति संगीत",
-      "मिलकर गाएं",
-      "ईश्वर गुणगान"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-11-14T04:53:41.220Z"
   }
 ]
