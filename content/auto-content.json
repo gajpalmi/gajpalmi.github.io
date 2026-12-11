@@ -2,6 +2,222 @@
   {
     "type": "item",
     "category": "Bhakti",
+    "title": "सच्ची आस्था का मार्ग",
+    "content": "भक्ति केवल अनुष्ठानों का नाम नहीं है, बल्कि यह मन की वह निर्मल अवस्था है जिसमें व्यक्ति हर परिस्थिति में धैर्य और कृतज्ञता बनाए रखता है। जब हम अपने कर्मों को पूरी निष्ठा और परोपकार की भावना के साथ करते हैं, तो वही ईश्वर की सच्ची आराधना बन जाती है।",
+    "keywords": [
+      "भक्ति",
+      "आस्था",
+      "कर्म",
+      "ईश्वर"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-11T08:52:46.264Z"
+  },
+  {
+    "type": "item",
+    "category": "Bhajan",
+    "title": "मन के मंदिर में दीया जलाओ",
+    "content": "मन के मंदिर में आज दीया जलाओ रे, प्रेम का पाठ तुम सबको पढ़ाओ रे। जीवन की राहों में अंधेरा जो छाए, नाम प्रभु का सदा दीप बन जाए। हर सांस में तू उसका सिमरन कर ले, अपनी इन पलकों को चरणों में धर ले।",
+    "keywords": [
+      "भजन",
+      "प्रभु सिमरन",
+      "आध्यात्मिक",
+      "संगीत"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-11T08:52:46.264Z"
+  },
+  {
+    "type": "item",
+    "category": "Kirtan",
+    "title": "हरि गुण गाओ मिलके सारे",
+    "content": "आइए मिलकर हरि गुण गाएं, अपने जीवन को धन्य बनाएं। संत जनों की वाणी कहती, नाम जपने से हर विपदा सहती। प्रेम भाव से ताल बजाओ, सुर से सुर मिलकर तुम गाओ, हरि का ध्यान लगाओ रे भाई।",
+    "keywords": [
+      "कीर्तन",
+      "हरि गुण",
+      "भक्ति संगीत",
+      "संकीर्तन"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-11T08:52:46.264Z"
+  },
+  {
+    "type": "item",
+    "category": "Shayari",
+    "title": "वक्त की रफ्तार",
+    "content": "जिंदगी के सफर में रफ्तार जरूरी है, मगर अपनों का साथ होना भी तो मजबूरी है। मंजिलें मिल ही जाएंगी एक दिन भटक कर ही सही, गुमराह तो वो हैं जो घर से निकले ही नहीं।",
+    "keywords": [
+      "शायरी",
+      "जिंदगी",
+      "सफर",
+      "प्रेरणा"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-11T08:52:46.264Z"
+  },
+  {
+    "type": "item",
+    "category": "Dialogues",
+    "title": "जीत और सीख के बीच का फर्क",
+    "content": "इंसान तब तक नहीं हारता जब तक वह मैदान छोड़ता नहीं, वह या तो जीतता है या फिर एक नया सबक सीखता है। हार तो बस एक अल्पविराम है, पूरी कहानी अभी बाकी है।",
+    "keywords": [
+      "संवाद",
+      "डायलॉग",
+      "प्रेरणा",
+      "संघर्ष"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-11T08:52:46.264Z"
+  },
+  {
+    "type": "item",
+    "category": "Knowledge",
+    "title": "समय प्रबंधन के आसान और प्रभावी तरीके",
+    "content": "दैनिक जीवन में समय का सही प्रबंधन करने से तनाव कम होता है और कार्यक्षमता बढ़ती है। अपने दिनभर के कार्यों को प्राथमिकता के आधार पर बांटें। सबसे जरूरी काम को पहले पूरा करें और बीच में छोटे विश्राम लें ताकि मानसिक थकान न हो।",
+    "keywords": [
+      "सामान्य ज्ञान",
+      "समय प्रबंधन",
+      "उत्पादकता",
+      "सुझाव"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-11T08:52:46.264Z"
+  },
+  {
+    "type": "item",
+    "category": "Blogs",
+    "title": "दैनिक जीवन में डिजिटल डिटॉक्स का महत्व",
+    "content": "आज के समय में हम सभी लगातार स्क्रीन के सामने रहते हैं, जिससे मानसिक स्वास्थ्य पर असर पड़ता है। डिजिटल डिटॉक्स यानी कुछ समय के लिए गैजेट्स से दूरी बनाना हमारे मानसिक सुकून के लिए बेहद जरूरी है। इस दौरान आप किताबें पढ़ सकते हैं या प्रकृति के करीब वक्त बिता सकते हैं।",
+    "keywords": [
+      "ब्लॉग",
+      "डिजिटल डिटॉक्स",
+      "मानसिक स्वास्थ्य",
+      "जीवनशैली"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-11T08:52:46.264Z"
+  },
+  {
+    "type": "item",
+    "category": "AI",
+    "title": "दैनिक कार्यों में कृत्रिम बुद्धिमत्ता (AI) का सही उपयोग",
+    "content": "AI आज हमारे जीवन का एक अहम हिस्सा बन गया है। इसका उपयोग लिखकर सामग्री तैयार करने, भाषा सीखने और जटिल डेटा को आसान बनाने में किया जा रहा है। हालांकि, किसी भी जानकारी की सटीकता की जांच स्वयं करना हमेशा बुद्धिमानी होती है।",
+    "keywords": [
+      "एआई",
+      "आर्टिफिशियल इंटेलिजेंस",
+      "तकनीक",
+      "उपयोग"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-11T08:52:46.264Z"
+  },
+  {
+    "type": "item",
+    "category": "Jokes",
+    "title": "पार्क की बातचीत",
+    "content": "पहला दोस्त: यार, मैं कल रात को सपना देख रहा था कि मैं आसमान में उड़ रहा हूँ। दूसरा दोस्त: अरे वाह! फिर क्या हुआ? पहला दोस्त: फिर क्या, सुबह मम्मी ने पानी की बाल्टी डाल दी और मैं बादलों से सीधा ज़मीन पर आ गया!",
+    "keywords": [
+      "चुटीले जोक्स",
+      "हास्य",
+      "मनोरंजन",
+      "मजेदार"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-11T08:52:46.264Z"
+  },
+  {
+    "type": "item",
+    "category": "Gaming",
+    "title": "बेहतर गेमिंग अनुभव के लिए उपयोगी टिप्स",
+    "content": "वीडियो गेम खेलते समय अपनी मुद्रा (पोश्चर) का ध्यान रखें और हर घंटे के बाद अपनी आँखों को आराम दें। गेमिंग के दौरान रणनीति बनाना और टीम के सदस्यों के साथ संवाद रखना आपकी जीत की संभावनाओं को बेहतर बना सकता है।",
+    "keywords": [
+      "गेमिंग",
+      "सुझाव",
+      "रणनीति",
+      "गेमर्स"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-11T08:52:46.264Z"
+  },
+  {
+    "type": "item",
+    "category": "Vlogs",
+    "title": "वीकेंड मॉर्निंग रूटीन व्लॉग की रूपरेखा",
+    "content": "अपने अगले व्लॉग की शुरुआत एक शांत सुबह के दृश्यों के साथ करें। इसमें चाय बनाने की प्रक्रिया, पौधों की देखभाल और सप्ताहांत की अपनी योजनाओं के बारे में दर्शकों से खुलकर बात करें। प्राकृतिक रोशनी और सौम्य पृष्ठभूमि संगीत आपके वीडियो को और आकर्षक बनाएंगे।",
+    "keywords": [
+      "व्लॉग",
+      "वीकेंड रूटीन",
+      "यूट्यूब",
+      "वीडियो आइडिया"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-11T08:52:46.264Z"
+  },
+  {
+    "type": "item",
+    "category": "News",
+    "title": "सीएम योगी द्वारा 'सीएम कमल योजना' की शुरुआत और उत्तर प्रदेश की महिलाओं के लिए घोषणा",
+    "content": "उत्तर प्रदेश में महिलाओं के लिए नई 'सीएम कमल योजना' की शुरुआत की जा रही है, जिसके तहत पात्र महिलाओं को वित्तीय सहायता प्रदान किए जाने की बात कही गई है। विभिन्न मीडिया रिपोर्ट्स के अनुसार इस योजना और संबंधित प्रक्रियाओं को लेकर तैयारियां चल रही हैं।",
+    "keywords": [
+      "समाचार",
+      "सीएम योगी",
+      "कमल योजना",
+      "उत्तर प्रदेश"
+    ],
+    "sourceNote": "Summary based on supplied news source; verify before relying on it.",
+    "sourceTitle": "CM योगी आज यूपी की महिलाओं को देंगे खास 'तोहफा', सीएम कमल योजना की करेंगे शुरूआत - India TV Hindi",
+    "sourcePublisher": "India TV Hindi",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRFYtQVVpYnVreFBlenc2Szh4UTIzZjlpNWEwdXB6aTVZSHhUMS1BS2NWVUw3UWhCMVJhb1BtYUw2bmhMTUhzSWxYaTgzUVhLN2t1WF90eWpKRURXT0gxU19CWE1WaVo5SjBZam1rZHFBU3VINnRYYTdCWHQ1N0Nqb3Z4aXBJVXZrcDQtSEc2LURGVUhBc1JJd21oMFR2Vll5NmZRSUhyUE13Qi0tUmloNWNZVkVJMmVUbW8zaDd3c1dRYmhldlU4bnNjU1BHQWtrampzS0lvTmxBck0?oc=5",
+    "sourceDate": "2026-12-11T05:12:23.000Z",
+    "generatedAt": "2026-12-11T08:52:46.264Z"
+  },
+  {
+    "type": "item",
+    "category": "Bhakti",
     "title": "सच्ची शांति का मार्ग",
     "content": "मन की शांति किसी बाहरी वस्तु या परिस्थिति में नहीं, बल्कि हमारे अपने भीतर वास करती है। जब हम वर्तमान क्षण को स्वीकार करना सीख जाते हैं और हर परिस्थिति में सकारात्मक दृष्टिकोण रखते हैं, तब जीवन का हर कष्ट अपने आप हल्का महसूस होने लगता है। ईश्वर पर अटूट विश्वास और कर्म में निष्ठा ही सबसे बड़ी साधना है।",
     "keywords": [
@@ -742,24 +958,6 @@
       "मेहनत",
       "संघर्ष",
       "प्रेरणा"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-07T06:10:02.270Z"
-  },
-  {
-    "type": "item",
-    "category": "Knowledge",
-    "title": "समय प्रबंधन के आसान और प्रभावी तरीके",
-    "content": "दैनिक जीवन में समय का सही प्रबंधन करने से तनाव कम होता है और उत्पादकता बढ़ती है। अपने दिन के जरूरी कामों की एक सूची (To-Do List) बनाएं और प्राथमिकता के आधार पर उन्हें पूरा करें। छोटे ब्रेक लेने से मानसिक ताजगी बनी रहती है।",
-    "keywords": [
-      "ज्ञान",
-      "समय प्रबंधन",
-      "उत्पादकता",
-      "तनाव मुक्ति"
     ],
     "sourceNote": "Original AI-generated content",
     "sourceTitle": "",
@@ -2044,24 +2242,6 @@
   },
   {
     "type": "item",
-    "category": "Bhajan",
-    "title": "मन के मंदिर में दीया जलाओ",
-    "content": "मन के मंदिर में आज दीया जलाओ रे, प्रेम का पाठ तुम सबको पढ़ाओ रे। जीवन की राहों में अंधेरा जो आए, सच्ची निष्ठा का प्रकाश फैलाओ रे। दुख और सुख तो धूप-छांव जैसे हैं, हर पल प्रभु का गुणगायन गाओ रे।",
-    "keywords": [
-      "भजन",
-      "प्रार्थना",
-      "संगीत",
-      "मन के मंदिर"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-04T20:17:54.516Z"
-  },
-  {
-    "type": "item",
     "category": "Dialogues",
     "title": "जीत और मेहनत के संवाद",
     "content": "\"किस्मत के भरोसे बैठने वाले सिर्फ इंतजार करते रह जाते हैं, और मेहनत करने वाले अपनी तकदीर की लकीरें खुद लिख लेते हैं। समय किसी के लिए नहीं रुकता, इसलिए फैसला आपका है कि इसे गवाना है या इतिहास बनाना है।\"",
@@ -2070,23 +2250,6 @@
       "डायलॉग",
       "मेहनत",
       "सफलता"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-04T20:17:54.516Z"
-  },
-  {
-    "type": "item",
-    "category": "Jokes",
-    "title": "पार्क की बातचीत",
-    "content": "संतोष पार्क में टहल रहा था, तभी सामने से उसका पुराना दोस्त राहुल मिल गया।\nराहुल: भाई, आजकल तुम बहुत शांत रहते हो, क्या राज है?\nसंतोष: मैंने सीख लिया है कि मूर्खों से बहस करने से अच्छा है कि उनकी बात पर मुस्कुराकर आगे बढ़ जाओ।\nराहुल: वाह! लेकिन क्या यह हमेशा काम करता है?\nसंतोष: बिल्कुल, क्योंकि इससे सामने वाला कन्फ्यूज हो जाता है कि तुमने उसकी बात समझी भी या नहीं!",
-    "keywords": [
-      "चुटीले जोक्स",
-      "हास्य",
-      "मजेदार चुटकुले"
     ],
     "sourceNote": "Original AI-generated content",
     "sourceTitle": "",
@@ -2596,24 +2759,6 @@
       "स्ट्रैटेजी",
       "टिप्स",
       "गेमिंग स्किल्स"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-01T01:00:18.657Z"
-  },
-  {
-    "type": "item",
-    "category": "Vlogs",
-    "title": "वीकेंड मॉर्निंग रूटीन व्लॉग की रूपरेखा",
-    "content": "एक आकर्षक वीकेंड व्लॉग बनाने के लिए सुबह की शुरुआत अपने पसंदीदा चाय या कॉफी के कप के साथ करें। इसके बाद घर के पौधों की देखभाल, हल्की एक्सरसाइज और दिनभर की अपनी प्लानिंग को कैमरे पर रिकॉर्ड करें। दर्शकों को प्रामाणिक और सहज अनुभव दिखाना सबसे अधिक पसंद आता है।",
-    "keywords": [
-      "व्लॉग",
-      "वीकेंड",
-      "रूटीन",
-      "यूट्यूब"
     ],
     "sourceNote": "Original AI-generated content",
     "sourceTitle": "",
@@ -3478,24 +3623,6 @@
   },
   {
     "type": "item",
-    "category": "Blogs",
-    "title": "दैनिक जीवन में डिजिटल डिटॉक्स का महत्व",
-    "content": "आज के दौर में हम सभी स्मार्टफ़ोन और कंप्यूटर से घिरे हुए हैं। स्क्रीन के सामने ज्यादा समय बिताने से आंखों पर जोर पड़ने के साथ-साथ मानसिक शांति भी प्रभावित होती है। सप्ताह में कुछ घंटे बिना गैजेट के बिताना, जिसे डिजिटल डिटॉक्स कहा जाता है, मानसिक स्वास्थ्य के लिए बेहद फायदेमंद हो सकता है। इस दौरान आप किताबें पढ़ सकते हैं, प्रकृति के करीब जा सकते हैं या अपने परिवार के साथ गुणवत्तापूर्ण समय बिता सकते हैं।",
-    "keywords": [
-      "ब्लॉग",
-      "डिजिटल डिटॉक्स",
-      "मानसिक स्वास्थ्य",
-      "जीवनशैली"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-11-28T01:04:15.719Z"
-  },
-  {
-    "type": "item",
     "category": "Jokes",
     "title": "शिक्षक और छात्र की मजेदार बातचीत",
     "content": "शिक्षक: बताओ बच्चों, यदि पृथ्वी के अंदर बहुत गर्मी है, तो उत्तरी ध्रुव पर बर्फ क्यों जमी है?\nछात्र: सर, वहां पर आइसक्रीम की फैक्ट्रियां लगी होंगी!\nशिक्षक आज तक सोच में डूबे हैं कि छात्र को पास करें या भूगोल की किताब दोबारा पढ़ाएं।",
@@ -4265,25 +4392,6 @@
       "किताबें",
       "डिजिटल युग",
       "एकाग्रता"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-11-24T03:48:25.763Z"
-  },
-  {
-    "type": "item",
-    "category": "AI",
-    "title": "दैनिक कार्यों में कृत्रिम बुद्धिमत्ता (AI) का सही उपयोग",
-    "content": "आर्टिफिशियल इंटेलिजेंस हमारे जीवन को सुगम बना रहा है। इसका उपयोग ईमेल ड्राफ्ट करने, भाषा सीखने, और जटिल डेटा को सरल रूप में समझने के लिए किया जा सकता है। हालांकि, यह मानव रचनात्मकता और निर्णय लेने की क्षमता का विकल्प नहीं है, बल्कि एक सहायक उपकरण है।",
-    "keywords": [
-      "AI",
-      "आर्टिफिशियल इंटेलिजेंस",
-      "तकनीक",
-      "उपयोग",
-      "भविष्य"
     ],
     "sourceNote": "Original AI-generated content",
     "sourceTitle": "",
@@ -5368,115 +5476,6 @@
     "sourcePublisher": "GAMEZONE ARENA",
     "sourceUrl": "",
     "sourceDate": "",
-    "generatedAt": "2026-11-18T23:52:39.389Z"
-  },
-  {
-    "type": "item",
-    "category": "Shayari",
-    "title": "वक्त और मुकाम की बात",
-    "content": "फसलों को सींचने के लिए धूप भी जरूरी है, सिर्फ छांव से पौधे कभी बड़े नहीं होते। वक्त की हर ठोकर हमें मजबूत बनाती है, रास्तों के कांटे ही मंजिल का पता बताते हैं।",
-    "keywords": [
-      "शायरी",
-      "जिंदगी",
-      "संघर्ष",
-      "प्रेरणा"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-11-18T23:52:39.389Z"
-  },
-  {
-    "type": "item",
-    "category": "Dialogues",
-    "title": "सफलता का असली मोल",
-    "content": "मेहनत खामोशी से की जाती है, ताकि सफलता खुद शोर मचाए। जो लोग रातों में जागकर अपनी तकदीर लिखने की हिम्मत रखते हैं, सूरज उन्हीं के उगने पर चमकता है।",
-    "keywords": [
-      "संवाद",
-      "डायलॉग",
-      "मेहनत",
-      "सफलता"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-11-18T23:52:39.389Z"
-  },
-  {
-    "type": "item",
-    "category": "Blogs",
-    "title": "डिजिटल युग में मानसिक एकाग्रता कैसे बढ़ाएं",
-    "content": "आज के डिजिटल दौर में स्मार्टफोन और सोशल मीडिया हमारी एकाग्रता को लगातार प्रभावित कर रहे हैं। नोटिफिकेशन की लगातार आवाजें हमारे ध्यान को भटकाती हैं। इससे बचने के लिए जरूरी है कि हम दिन में कुछ समय 'डिजिटल डिटॉक्स' के लिए निकालें। बिना फोन के कुछ समय बिताना, प्रकृति के करीब रहना और एक समय में एक ही काम करना मानसिक स्पष्टता और शांति लाता है।",
-    "keywords": [
-      "ब्लॉग",
-      "मानसिक स्वास्थ्य",
-      "एकाग्रता",
-      "डिजिटल डिटॉक्स"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-11-18T23:52:39.389Z"
-  },
-  {
-    "type": "item",
-    "category": "Jokes",
-    "title": "किताब और पढ़ाई की बातें",
-    "content": "टीचर: राहुल, बताओ किताब हमारी सबसे अच्छी दोस्त क्यों होती है?\nराहुल: क्योंकि सर, वह कभी भी हमसे ये नहीं पूछती कि कल जो समझाया था, वो समझ आया या नहीं!\nटीचर चुप, राहुल मुस्कुराया।",
-    "keywords": [
-      "चुम्बक",
-      "jokes",
-      "हास्य",
-      "मजेदार चुटकुले"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-11-18T23:52:39.389Z"
-  },
-  {
-    "type": "item",
-    "category": "Vlogs",
-    "title": "स्थानीय बाजारों की सैर पर हिंदी व्लॉग कैसे बनाएं",
-    "content": "अपने शहर के पारंपरिक और पुराने बाजारों को अपने व्लॉग का हिस्सा बनाएं। वहां की स्थानीय संस्कृति, खान-पान और कारीगरों की कला को कैमरे में कैद करें। व्लॉग की शुरुआत एक आकर्षक हुक के साथ करें, जैसे 'क्या आपने कभी हमारे शहर की यह खास गली देखी है?' वीडियो में साफ आवाज और स्थिर फुटेज का विशेष ध्यान रखें ताकि दर्शकों को जुड़ाव महसूस हो।",
-    "keywords": [
-      "व्लॉग",
-      "वीडियो आइडिया",
-      "मार्केट व्लॉग",
-      "कंटेंट क्रिएशन"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-11-18T23:52:39.389Z"
-  },
-  {
-    "type": "item",
-    "category": "News",
-    "title": "ट्रम्प, पुतिन और जिनपिंग की डिनर पर मुलाकात: तीनों नेताओं की कल मीटिंग; चीनी राष्ट्रपति प्रोटोकॉल तोड़कर...",
-    "content": "हाल ही में अमेरिकी राष्ट्रपति डोनाल्ड ट्रम्प, रूसी राष्ट्रपति व्लादिमीर पुतिन और चीनी राष्ट्रपति शी जिनपिंग की डिनर पर मुलाकात हुई। चीन में हुई इस बैठक के दौरान चीनी राष्ट्रपति ने प्रोटोकॉल तोड़कर स्वागत किया और विभिन्न अंतरराष्ट्रीय मुद्दों पर चर्चा की गई।",
-    "keywords": [
-      "समाचार",
-      "अंतरराष्ट्रीय",
-      "ट्रम्प",
-      "पुतिन",
-      "जिनपिंग"
-    ],
-    "sourceNote": "Summary based on supplied news source; verify before relying on it.",
-    "sourceTitle": "ट्रम्प, पुतिन और जिनपिंग की डिनर पर मुलाकात: तीनों नेताओं की कल मीटिंग; चीनी राष्ट्रपति प्रोटोकॉल तोड़कर ट्... - Dainik Bhaskar",
-    "sourcePublisher": "Dainik Bhaskar",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZTQtVGRsWXpabHA5MTdlb3dGUWctaG5SVERIZUJXRGhuSWFRckNIWTdXaFZzX2RhVW92Y3YyRmpTS3NpQ3N5N1Y2Z2U4OS1Xc1A1RkhkUFNkZi1DYjdSZVl1RU5BUVJfbjMwSTN6dU5BXzVEa3o5UUxwVWNSNjc1YnE0Um1wczZHUlZQWWVYTXIyc1MxUGRrdTBFT3MxZTJaN3o2cHNlNmlMc0tDVmtDaFJyTm8yN0tLcVE?oc=5",
-    "sourceDate": "2026-11-18T13:56:18.000Z",
     "generatedAt": "2026-11-18T23:52:39.389Z"
   }
 ]
