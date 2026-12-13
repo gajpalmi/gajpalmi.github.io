@@ -2,6 +2,222 @@
   {
     "type": "item",
     "category": "Bhakti",
+    "title": "मन की शांति और सच्ची आराधना",
+    "content": "सच्ची भक्ति किसी दिखावे की मोहताज नहीं होती। जब मन शांत हो और विचारों में पवित्रता हो, तो हर पल ईश्वर की आराधना के समान बन जाता है। अपने कर्तव्यों का पालन करते हुए भगवान का स्मरण रखना ही सबसे बड़ा धर्म है।",
+    "keywords": [
+      "भक्ति",
+      "मन की शांति",
+      "आराधना",
+      "ईश्वर स्मरण"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-13T11:39:22.005Z"
+  },
+  {
+    "type": "item",
+    "category": "Bhajan",
+    "title": "चलो मन मंदिर की ओर",
+    "content": "चलो मन मंदिर की ओर, जहाँ बरसे प्रेम का नूर।\nजीवन की इस भागदौड़ में, पा लो थोड़ा सा सुकून जरूर।\nदीपक ज्ञान का जलाओ हर पल, मिटा दो सारे अंधियारे,\nवही है अपना मीत साजन, जो दिल के सबसे है प्यारे।",
+    "keywords": [
+      "भजन",
+      "मन मंदिर",
+      "प्रेम",
+      "ज्ञान"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-13T11:39:22.005Z"
+  },
+  {
+    "type": "item",
+    "category": "Kirtan",
+    "title": "सुमधुर नाम संकीर्तन",
+    "content": "आइए मिलकर गाएं प्रभु के गुण गाथा।\nजिन्हें सुनकर सुधर जाती है जीवन की हर गाथा।।\nनाम जपने से मिट जाते हैं मन के सब संताप।\nमिलती है सच्ची राहत और दूर होते हैं पाप।।",
+    "keywords": [
+      "कीर्तन",
+      "नाम संकीर्तन",
+      "प्रभु गुण",
+      "भक्ति संगीत"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-13T11:39:22.005Z"
+  },
+  {
+    "type": "item",
+    "category": "Shayari",
+    "title": "वक्त और हालात",
+    "content": "वक्त बदलता है तो निशान छोड़ जाता है,\nहर नया सवेरा एक नया अरमान छोड़ जाता है।\nपरिस्थितियों से लड़कर जो आगे बढ़ जाएं,\nवही इंसान इतिहास में अपना नाम छोड़ जाता है।",
+    "keywords": [
+      "शायरी",
+      "वक्त",
+      "हौसला",
+      "प्रेरणा"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-13T11:39:22.005Z"
+  },
+  {
+    "type": "item",
+    "category": "Dialogues",
+    "title": "सपनों की उड़ान",
+    "content": "रास्ते कितने भी लंबे हों, अगर कदम मजबूत हैं तो मंज़िल तक पहुंचना तय है। डर को अपना विरोधी नहीं, बल्कि अपने सफर का सलाहकार बनाओ, जीत खुद-ब-खुद कदम चूमेगी।",
+    "keywords": [
+      "संवाद",
+      "डायलॉग",
+      "सफलता",
+      "प्रेरणा"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-13T11:39:22.005Z"
+  },
+  {
+    "type": "item",
+    "category": "Knowledge",
+    "title": "दैनिक जीवन में समय प्रबंधन का महत्व",
+    "content": "समय प्रबंधन किसी भी व्यक्ति की व्यक्तिगत और व्यावसायिक सफलता की रीढ़ होता है। अपने दिनभर के कार्यों की सूची पहले से तैयार करके और महत्वपूर्ण कार्यों को प्राथमिकता देकर हम तनाव मुक्त जीवन जी सकते हैं और उत्पादकता बढ़ा सकते हैं।",
+    "keywords": [
+      "ज्ञान",
+      "समय प्रबंधन",
+      "उत्पादकता",
+      "सफलता"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-13T11:39:22.005Z"
+  },
+  {
+    "type": "item",
+    "category": "Blogs",
+    "title": "सकारात्मक आदतों का निर्माण कैसे करें?",
+    "content": "जीवन में बड़े बदलाव रातों-रात नहीं आते, बल्कि छोटी-छोटी अच्छी आदतों को रोजाना अपनाने से आते हैं। सुबह जल्दी उठना, नियमित रूप से पढ़ना और सकारात्मक लोगों के बीच रहना हमारे मानसिक स्वास्थ्य को बेहतर बनाता है और हमें लक्ष्य के करीब ले जाता है।",
+    "keywords": [
+      "ब्लॉग",
+      "सकारात्मक आदतें",
+      "मानसिक स्वास्थ्य",
+      "विकास"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-13T11:39:22.005Z"
+  },
+  {
+    "type": "item",
+    "category": "AI",
+    "title": "दैनिक कार्यों में कृत्रिम बुद्धिमत्ता (AI) का सही उपयोग",
+    "content": "कृत्रिम बुद्धिमत्ता यानी AI आज हमारे जीवन का एक अहम हिस्सा बन गया है। इसका उपयोग ईमेल ड्राफ्ट करने, अध्ययन सामग्री तैयार करने और रचनात्मक विचारों को गति देने के लिए किया जा सकता है। हालांकि, परिणामों की सटीकता की जांच हमेशा मानव विवेक से करनी चाहिए।",
+    "keywords": [
+      "एआई",
+      "कृत्रिम बुद्धिमत्ता",
+      "तकनीक",
+      "उत्पादकता"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-13T11:39:22.005Z"
+  },
+  {
+    "type": "item",
+    "category": "Jokes",
+    "title": "हंसमुख पल",
+    "content": "टीचर (छात्र से): बताओ, 'अमृत' और 'विष' में क्या अंतर है?\nछात्र: सर, अगर पत्नी कुछ कहे और हम चुपचाप सुन लें तो वह 'अमृत' है, और अगर हम जवाब दे दें तो वही बात 'विष' बन जाती है!\n(कक्षा में सभी जोर से हंस पड़े)",
+    "keywords": [
+      "चुटीले जोक्स",
+      "हास्य",
+      "मनोरंजन",
+      "हंसमुख"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-13T11:39:22.005Z"
+  },
+  {
+    "type": "item",
+    "category": "Gaming",
+    "title": "गेमिंग के दौरान आंखों और स्वास्थ्य की देखभाल",
+    "content": "लंबे समय तक गेमिंग करने से आंखों पर जोर पड़ सकता है और थकान हो सकती है। हर 45 मिनट के बाद स्क्रीन से नजरें हटाकर कुछ देर विश्राम करें, पर्याप्त पानी पिएं और हल्की स्ट्रेचिंग करें ताकि शारीरिक सक्रियता बनी रहे।",
+    "keywords": [
+      "गेमिंग",
+      "स्वास्थ्य",
+      "टिप्स",
+      "सतर्कता"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-13T11:39:22.005Z"
+  },
+  {
+    "type": "item",
+    "category": "Vlogs",
+    "title": "वीकेंड की डायरी: एक नया व्लॉग आइडिया",
+    "content": "यदि आप इस वीकेंड नया व्लॉग शूट करने की सोच रहे हैं, तो 'एक दिन शहर की पुरानी गलियों और स्थानीय खान-पान की सैर' विषय पर काम कर सकते हैं। दर्शकों को अनछुए कोने और पारंपरिक चीजें देखना बहुत पसंद आता है।",
+    "keywords": [
+      "व्लॉग",
+      "वीकेंड आइडिया",
+      "कंटेंट क्रिएशन",
+      "वीडियो"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-13T11:39:22.005Z"
+  },
+  {
+    "type": "item",
+    "category": "News",
+    "title": "IND vs SL: विराट कोहली का शानदार प्रदर्शन और वाइजैग में शतक",
+    "content": "विशाखापत्तनम में खेले जा रहे मैच में विराट कोहली ने शानदार बल्लेबाजी करते हुए अपने वनडे करियर का 56वां शतक जड़ा और इस दौरान कई महत्वपूर्ण रिकॉर्ड अपने नाम किए।",
+    "keywords": [
+      "क्रिकेट",
+      "विराट कोहली",
+      "शतक",
+      "भारत बनाम श्रीलंका"
+    ],
+    "sourceNote": "Summary based on supplied news source; verify before relying on it.",
+    "sourceTitle": "IND vs SL: पहले मिला अंपायर का साथ, फिर छूटा आसान कैच, विराट कोहली ने वाइजैग में जड़ दिए 700 से अधिक रन! - AajTak",
+    "sourcePublisher": "AajTak",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQcmpaVFV1XzFrZmVsMExWdU5UcW9DRjJSTDBValJ5N0lNRndJQmIwUFpOYkNPbkRwM0N3TUpsTGhJbGViX3Y4aU94Rm14Q0F4Rks5dWtGQzVTbTZoeW0tVDVMaEhkVHdra3ZRVzR3NmVWNUg3ZjBKQTVNYnlFd1h5RWRKdG5zZ0p0bVotNW5Iblh6cnUzN3Q2VG5jdzlMcVVRN3JrdW5qaHZGWTRIMS1ERW1VRzBJNG5TVUJDRGxWOGdndm0zOVRwb2VuX0NKeXpxcVBSd21kbnFjOG5xREVHQVZoNFJvY1FTeXhmeng5aWRhWVBCTEgtZG9aRUJaUUN40gGGAkFVX3lxTE9PbjEySUxZNkp4dC04RGg4aWlGWjJWMk9hdGx6RjVxX3Zycm1WeUExZm9HN1ZTek9jVE1pTUxQUlBCMVlxWFoxbWtLTzFFTUhSNUFJaFM4UTJYdVY4U1JCRUt5dHFlSGtqMmpoWUJPWWJMMG5LUnUxVnRfeFQ4aHNJblRJdmZRODNTdFFYd2lMZmxPWmNmZHlON0xfbUlnelh4aHYxbDVWOXBBdi1tbTFnTVNSQXZHeFFjNFM0VFpEUkxOWXVJSUJoYl9Db1Vkak1aUFZjeUUwYWN6QXZDcDNOdTFEZzh0NU11NFF3RmZEa0xjX3J1alp6VGVPd1JuWUNoN0phMWc?oc=5",
+    "sourceDate": "2026-12-13T10:07:08.000Z",
+    "generatedAt": "2026-12-13T11:39:22.005Z"
+  },
+  {
+    "type": "item",
+    "category": "Bhakti",
     "title": "सच्ची आस्तिकता और आंतरिक शांति",
     "content": "भक्ति केवल अनुष्ठानों का नाम नहीं है, बल्कि यह मन की वह स्थिति है जहाँ हर परिस्थिति में संतोष और स्थिरता बनी रहती है। जब हम अपने कर्मों को पूरी ईमानदारी से करते हैं और परिणाम को ईश्वर पर छोड़ देते हैं, तो जीवन का तनाव स्वतः कम हो जाता है। सच्चे भाव से किया गया ध्यान और प्रार्थना मन को एकाग्र करती है और हमें सकारात्मक ऊर्जा से भर देती है।",
     "keywords": [
@@ -218,25 +434,6 @@
   },
   {
     "type": "item",
-    "category": "Bhakti",
-    "title": "मन की शांति और सच्ची आराधना",
-    "content": "जीवन की भागदौड़ में कुछ पल खुद के लिए और ईश्वर के स्मरण के लिए निकालना अति आवश्यक है। जब हम शांत मन से अपने आराध्या का ध्यान करते हैं, तो भीतर एक अनोखी ऊर्जा का संचार होता है। सच्ची भक्ति वही है जो हमारे कर्मों में सदाचार और दूसरों के प्रति दया भाव जगाए।",
-    "keywords": [
-      "भक्ति",
-      "ईश्वर",
-      "शांति",
-      "आराधना",
-      "GAMEZONE ARENA"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-12T05:04:47.958Z"
-  },
-  {
-    "type": "item",
     "category": "Bhajan",
     "title": "नया सवेरा लेकर आया प्रभु का नाम",
     "content": "नया सवेरा लेकर आया प्रभु का नाम, ले लो सुबह-सुबह तुम भगवान का नाम। सूरज की किरणें चमके जैसे तेरा धाम, चरणों में तेरे झुक जाए ये सारे संसार का धाम। मन की वीणा से निकले बस यही एक गान, सुख-दुःख में तू ही मेरा सच्चा भगवान।",
@@ -302,25 +499,6 @@
       "डायलॉग",
       "मेहनत",
       "किस्मत",
-      "GAMEZONE ARENA"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-12T05:04:47.958Z"
-  },
-  {
-    "type": "item",
-    "category": "Knowledge",
-    "title": "दैनिक जीवन में समय प्रबंधन का महत्व",
-    "content": "समय किसी के लिए नहीं रुकता। प्रभावी समय प्रबंधन (Time Management) से न केवल हमारा तनाव कम होता है, बल्कि उत्पादकता भी बढ़ती है। अपने दिनभर के कामों की सूची (To-Do List) बनाएं, जरूरी कार्यों को प्राथमिकता दें और छोटे-छोटे अंतराल पर विश्राम करें ताकि ऊर्जा बनी रहे।",
-    "keywords": [
-      "ज्ञान",
-      "समय प्रबंधन",
-      "उत्पादकता",
-      "सामान्य जानकारी",
       "GAMEZONE ARENA"
     ],
     "sourceNote": "Original AI-generated content",
@@ -553,24 +731,6 @@
   },
   {
     "type": "item",
-    "category": "AI",
-    "title": "दैनिक कार्यों में कृत्रिम बुद्धिमत्ता (AI) का सही उपयोग",
-    "content": "AI आज हमारे जीवन का एक अहम हिस्सा बन गया है। इसका उपयोग लिखकर सामग्री तैयार करने, भाषा सीखने और जटिल डेटा को आसान बनाने में किया जा रहा है। हालांकि, किसी भी जानकारी की सटीकता की जांच स्वयं करना हमेशा बुद्धिमानी होती है।",
-    "keywords": [
-      "एआई",
-      "आर्टिफिशियल इंटेलिजेंस",
-      "तकनीक",
-      "उपयोग"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-11T08:52:46.264Z"
-  },
-  {
-    "type": "item",
     "category": "Jokes",
     "title": "पार्क की बातचीत",
     "content": "पहला दोस्त: यार, मैं कल रात को सपना देख रहा था कि मैं आसमान में उड़ रहा हूँ। दूसरा दोस्त: अरे वाह! फिर क्या हुआ? पहला दोस्त: फिर क्या, सुबह मम्मी ने पानी की बाल्टी डाल दी और मैं बादलों से सीधा ज़मीन पर आ गया!",
@@ -705,24 +865,6 @@
       "वक्त",
       "जिंदगी",
       "हुनर"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-09T03:12:45.429Z"
-  },
-  {
-    "type": "item",
-    "category": "Dialogues",
-    "title": "सपनों की उड़ान",
-    "content": "\"मंजिलें उन्हीं को मिलती हैं जिनके सपनों में जान होती है, पंखों से कुछ नहीं होता,ौसलों से उड़ान होती है। आज मेहनत करेंगे तो कल इतिहास हमारा भी लिखा जाएगा।\"",
-    "keywords": [
-      "संवाद",
-      "डायलॉग",
-      "हौसला",
-      "सफलता"
     ],
     "sourceNote": "Original AI-generated content",
     "sourceTitle": "",
@@ -3400,24 +3542,6 @@
   },
   {
     "type": "item",
-    "category": "Kirtan",
-    "title": "सुमधुर नाम संकीर्तन",
-    "content": "मिलकर गाओ रे गुणगान, पावन हो जाए प्राण। नाम जपने से मिलती है राहत, हर मुश्किल में मिलती है चाहत। ताल से ताल मिलाओ रे, सुर में सुर गाओ रे। आनंद की गंगा बहेगी यहाँ, झूम उठेगा सारा जहान।",
-    "keywords": [
-      "कीर्तन",
-      "नाम संकीर्तन",
-      "संगीत",
-      "भक्ति"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-11-29T15:01:46.779Z"
-  },
-  {
-    "type": "item",
     "category": "Shayari",
     "title": "ख्वाबों की उड़ान",
     "content": "फसलों की उम्मीद में बारिश का इंतज़ार क्यों करें, खुद मेहनत के पसीने से सींचकर बंजर ज़मीन को हरा-भरा करें। हवाओं के रुख मोड़ने का हुनर सीख लो दोस्तों, अपनी मंजिलों के रास्ते खुद ही तय कर लो दोस्तों।",
@@ -5353,132 +5477,6 @@
     "sourcePublisher": "GAMEZONE ARENA",
     "sourceUrl": "",
     "sourceDate": "",
-    "generatedAt": "2026-11-20T23:40:06.039Z"
-  },
-  {
-    "type": "item",
-    "category": "Shayari",
-    "title": "ख्वाबों के सफर में",
-    "content": "ख्वाबों के सफर में चलना अभी बाकी है,\nमुश्किलों से दो-दो हाथ करना अभी बाकी है।\nमाना कि रातों ने डराया है बहुत हमको,\nमगर सुबह की रोशनी में ढलना अभी बाकी है।",
-    "keywords": [
-      "शायरी",
-      "हिंदी शायरी",
-      "संघर्ष",
-      "प्रेरणा"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-11-20T23:40:06.039Z"
-  },
-  {
-    "type": "item",
-    "category": "Knowledge",
-    "title": "दैनिक जीवन में समय प्रबंधन के सरल उपाय",
-    "content": "समय प्रबंधन किसी भी व्यक्ति के व्यक्तिगत और व्यावसायिक जीवन में संतुलन बनाए रखने के लिए बेहद आवश्यक है। अपने दिन की शुरुआत एक स्पष्ट योजना के साथ करें। सबसे महत्वपूर्ण कार्यों को पहले सूची में रखें और उन्हें प्राथमिकता दें। बीच-बीच में छोटे विश्राम लेना भी मानसिक थकान को दूर करने और उत्पादकता को बढ़ाने में मदद करता है।",
-    "keywords": [
-      "सामान्य ज्ञान",
-      "समय प्रबंधन",
-      "उत्पादकता",
-      "दैनिक जीवन"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-11-20T23:40:06.039Z"
-  },
-  {
-    "type": "item",
-    "category": "Blogs",
-    "title": "सकारात्मक आदतों का हमारे दैनिक जीवन पर प्रभाव",
-    "content": "हम दिनभर में जो छोटी-छोटी आदतें अपनाते हैं, वे लंबे समय तक हमारे जीवन की दिशा तय करती हैं। सुबह जल्दी उठना, नियमित रूप से पढ़ना, अपने काम के प्रति ईमानदार रहना और अपनों के लिए समय निकालना कुछ ऐसी आदतें हैं जो मानसिक और शारीरिक स्वास्थ्य दोनों को बेहतर बनाती हैं। बदलाव रातों-रात नहीं आता, बल्कि लगातार किए गए छोटे प्रयासों से ही बड़ी सफलता हासिल होती है।",
-    "keywords": [
-      "ब्लॉग",
-      "सकारात्मक आदतें",
-      "जीवनशैली",
-      "प्रेरणा"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-11-20T23:40:06.039Z"
-  },
-  {
-    "type": "item",
-    "category": "Jokes",
-    "title": "किताब और मोबाइल की बातें",
-    "content": "पिता: बेटा, तुम अपना ज्यादातर समय मोबाइल पर ही क्यों बिताते हो? कभी कोई किताब भी खोल लिया करो।\nपुत्र: पिताजी, मैं किताब ही पढ़ रहा हूं बस फर्क इतना है कि यह ई-बुक है।\nपिता: अच्छा! तो जरा यह बताओ कि इस ई-बुक का पन्ना पलटने से बैटरी क्यों खर्च होती है?\nपुत्र निरुत्तर होकर मुस्कुराने लगा।",
-    "keywords": [
-      "चुटकुलें",
-      "हास्य",
-      "मजेदार",
-      "पारिवारिक जोक्स"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-11-20T23:40:06.039Z"
-  },
-  {
-    "type": "item",
-    "category": "Gaming",
-    "title": "ऑनलाइन गेमिंग में फोकस और रणनीति का महत्व",
-    "content": "किसी भी ऑनलाइन खेल में बेहतर प्रदर्शन करने के लिए केवल तेज रिफ्लेक्स ही काफी नहीं होते, बल्कि एक ठोस रणनीति की भी आवश्यकता होती है। अपनी टीम के सदस्यों के साथ सही तालमेल बिठाना और खेल के दौरान मानचित्र का सही उपयोग करना आपकी जीत की संभावनाओं को काफी हद तक बढ़ा देता है। लगातार हारने पर निराश होने के बजाय अपनी गलतियों से सीखना अधिक महत्वपूर्ण है।",
-    "keywords": [
-      "गेमिंग",
-      "रणनीति",
-      "टिप्स",
-      "ऑनलाइन गेम"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-11-20T23:40:06.039Z"
-  },
-  {
-    "type": "item",
-    "category": "Vlogs",
-    "title": "वीकेंड मॉर्निंग व्लॉग की रूपरेखा और स्क्रिप्ट विचार",
-    "content": "एक आकर्षक हिंदी व्लॉग की शुरुआत हमेशा एक सुंदर सुबह के दृश्य और सकारात्मक अभिवादन से होनी चाहिए। इस व्लॉग में आप अपने वीकेंड की दिनचर्या, घर के पास की किसी शांत जगह की सैर, या अपनी पसंदीदा कॉफी बनाने की प्रक्रिया को दिखा सकते हैं। दर्शकों से सीधे जुड़ने के लिए बीच-बीच में हल्के-फुल्के संवाद रखें और वीडियो के अंत में उनकी प्रतिक्रिया जरूर मांगें।",
-    "keywords": [
-      "व्लॉग",
-      "वीडियो आइडिया",
-      "वीकेंड रूटीन",
-      "स्क्रिप्ट"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-11-20T23:40:06.039Z"
-  },
-  {
-    "type": "item",
-    "category": "News",
-    "title": "चीन में शी और पुतिन के साथ शिखर सम्मेलन से ट्रंप को क्या हासिल हुआ",
-    "content": "बीबीसी की रिपोर्ट के अनुसार, चीन में शी जिनपिंग और व्लादिमीर पुतिन के साथ हुए शिखर सम्मेलन के परिणामों और वहां की गतिविधियों को लेकर अंतरराष्ट्रीय स्तर पर चर्चा की गई है।",
-    "keywords": [
-      "समाचार",
-      "अंतरराष्ट्रीय",
-      "शिखर सम्मेलन",
-      "चीन"
-    ],
-    "sourceNote": "Summary based on supplied news source; verify before relying on it.",
-    "sourceTitle": "चीन में शी और पुतिन के साथ शिखर सम्मेलन से ट्रंप को क्या हासिल हुआ? - BBC",
-    "sourcePublisher": "BBC",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiZVlxUk4zd0NtRkhCTlg2VlkyM1JqV2hUSXZJdUhCbW9STHZ1QjRQQjItMDdCTlA0a0I5bmc1MkhrUjdPWEdzckhTN1Nmcjg0aWtFdnJHV2JpdEZo0gFiQVVfeXFMTnpmU3JKdy1DelltekloNWEyblJSb3RiUWd5dmNheFp1WnJzZXZFRGpkQWV4RDdGZ1JUVEtKRkZjWUMyTzNaRXRvdXlPT0Utc01HNXR4LWo1WHprTDBUVnB2NVE?oc=5",
-    "sourceDate": "2026-11-20T18:17:37.000Z",
     "generatedAt": "2026-11-20T23:40:06.039Z"
   }
 ]
