@@ -2,6 +2,233 @@
   {
     "type": "item",
     "category": "Bhakti",
+    "title": "मन की शांति का मार्ग",
+    "content": "जीवन की भागदौड़ में आंतरिक शांति पाना ही सबसे बड़ी साधना है। जब मन शांत होता है, तो हर कठिन परिस्थिति का सामना आसानी से किया जा सकता है। प्रतिदिन कुछ पल खुद के साथ बिताएं और सकारात्मक विचारों को अपनाएं।",
+    "keywords": [
+      "भक्ति",
+      "शांति",
+      "सकारात्मकता",
+      "जीवन",
+      "साधना"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-25T04:37:20.061Z"
+  },
+  {
+    "type": "item",
+    "category": "Bhajan",
+    "title": "जागो हे मनमीत",
+    "content": "जागो हे मनमीत, प्रभु का नाम पुकारो। जीवन की हर एक बेला में, सबका दुख निवारो। सुबह की पहली किरण के साथ, मन में दीप जलाओ। प्रेम और करुणा का पावन, संदेश सबको सुनाओ।",
+    "keywords": [
+      "भजन",
+      "प्रभु",
+      "भक्ति गीत",
+      "मन",
+      "संदेश"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-25T04:37:20.061Z"
+  },
+  {
+    "type": "item",
+    "category": "Kirtan",
+    "title": "नाम सिमरन की महिमा",
+    "content": "मिलकर गाएं गुण गोपाल के, मिट जाएं सारे भ्रम जाल के। सुर से सुर जब मिलने लगते, मन के सारे बंधन कटते। हरि का नाम अमोलक हीरा, हर लेवे तन-मन की पीरा।",
+    "keywords": [
+      "कीर्तन",
+      "नाम सिमरन",
+      "हरि गुण",
+      "भक्ति",
+      "संगीत"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-25T04:37:20.061Z"
+  },
+  {
+    "type": "item",
+    "category": "Shayari",
+    "title": "वक़्त की रफ्तार",
+    "content": "वक़्त की रफ्तार से जो कदम मिला कर चलते हैं, अंधेरे रास्तों में भी वे दीया बन कर जलते हैं। मुश्किलें तो हर मोड़ पर इम्तिहान लेंगी तुम्हारी, जो हौसला न छोड़ें वही मंज़िल को पाते हैं।",
+    "keywords": [
+      "शायरी",
+      "वक़्त",
+      "हौसला",
+      "मंज़िल",
+      "जिंदगी"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-25T04:37:20.061Z"
+  },
+  {
+    "type": "item",
+    "category": "Dialogues",
+    "title": "निर्णय का अधिकार",
+    "content": "हर इंसान अपनी किस्मत का लेखक खुद होता है। दूसरे सिर्फ सलाह दे सकते हैं, पन्ना किस रंग से रंगा जाएगा यह तय करने का अधिकार सिर्फ तुम्हारा अपना है।",
+    "keywords": [
+      "संवाद",
+      "निर्णय",
+      "किस्मत",
+      "प्रेरणा",
+      "डायलॉग"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-25T04:37:20.061Z"
+  },
+  {
+    "type": "item",
+    "category": "Knowledge",
+    "title": "समय प्रबंधन के सरल उपाय",
+    "content": "दैनिक जीवन में समय का सही उपयोग करने के लिए कार्यों को प्राथमिकता के आधार पर बांटना जरूरी है। सबसे महत्वपूर्ण काम को पहले पूरा करने से मानसिक तनाव कम होता है और उत्पादकता बढ़ती है।",
+    "keywords": [
+      "ज्ञान",
+      "समय प्रबंधन",
+      "उत्पादकता",
+      "तनाव मुक्ति",
+      "जीवन शैली"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-25T04:37:20.061Z"
+  },
+  {
+    "type": "item",
+    "category": "Blogs",
+    "title": "दैनिक जीवन में डिजिटल संतुलन",
+    "content": "आज के डिजिटल युग में स्क्रीन टाइम बहुत बढ़ गया है। मानसिक स्वास्थ्य को बेहतर रखने के लिए यह आवश्यक है कि हम तकनीक का उपयोग सीमित करें और प्रकृति के करीब समय बिताएं। छोटी-छोटी आदतें हमारे जीवन में बड़ा बदलाव ला सकती हैं।",
+    "keywords": [
+      "ब्लॉग",
+      "डिजिटल संतुलन",
+      "मानसिक स्वास्थ्य",
+      "जीवन शैली",
+      "तकनीक"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-25T04:37:20.061Z"
+  },
+  {
+    "type": "item",
+    "category": "AI",
+    "title": "दैनिक कार्यों में एआई का व्यावहारिक उपयोग",
+    "content": "कृत्रिम बुद्धिमत्ता यानी एआई आज हमारे रोजमर्रा के कामों को आसान बना रहा है। ईमेल ड्राफ्ट करने से लेकर डेटा व्यवस्थित करने तक, इसके उपयोग से समय की बचत होती है। हालांकि, परिणामों की सटीकता की जांच स्वयं करना हमेशा बुद्धिमानी है।",
+    "keywords": [
+      "एआई",
+      "कृत्रिम बुद्धिमत्ता",
+      "तकनीक",
+      "उत्पादकता",
+      "उपयोग"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-25T04:37:20.061Z"
+  },
+  {
+    "type": "item",
+    "category": "Jokes",
+    "title": "पार्क की बातचीत",
+    "content": "संतोष: यार, मैं कल रात को सपने में देख रहा था कि मैं अमेरिका घूम रहा हूँ। रमेश: वाह! फिर आगे क्या हुआ? संतोष: फिर क्या, मेरी नींद खुली तो देखा कि मैं तो रजाई ओढ़े अपने ही बिस्तर पर था, ठंड से कांप रहा था!",
+    "keywords": [
+      "चुटीले जोक्स",
+      "हास्य",
+      "मनोरंजन",
+      "मजेदार बातें"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-25T04:37:20.061Z"
+  },
+  {
+    "type": "item",
+    "category": "Gaming",
+    "title": "ऑनलाइन गेमिंग में ध्यान केंद्रित रखने के टिप्स",
+    "content": "गेमिंग के दौरान लगातार स्क्रीन के सामने रहने से आँखें थक सकती हैं। हर घंटे के बाद छोटा ब्रेक लें, पानी पिएं और स्ट्रेचिंग करें। इससे आपकी सतर्कता बनी रहेगी और गेमिंग प्रदर्शन में भी सुधार होगा।",
+    "keywords": [
+      "गेमिंग",
+      "टिप्स",
+      "स्वास्थ्य",
+      "सावधानी",
+      "गेमर्स"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-25T04:37:20.061Z"
+  },
+  {
+    "type": "item",
+    "category": "Vlogs",
+    "title": "वीकेंड मॉर्निंग वॉक व्लॉग की रूपरेखा",
+    "content": "इस व्लॉग की शुरुआत सुबह के ठहरे हुए मौसम और पार्क के दृश्यों से करें। अपने रूटीन वर्कआउट के बारे में बताएं और स्वस्थ जीवनशैली अपनाने के लिए दर्शकों को प्रेरित करें। अंत में एक छोटा सवाल पूछकर दर्शकों की प्रतिक्रिया लें।",
+    "keywords": [
+      "व्लॉग",
+      "रचनात्मकता",
+      "मॉर्निंग वॉक",
+      "वीडियो आइडिया",
+      "लाइफस्टाइल"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-25T04:37:20.061Z"
+  },
+  {
+    "type": "item",
+    "category": "News",
+    "title": "उत्तर भारत में कोहरे का असर और उड़ानें प्रभावित",
+    "content": "दिल्ली एनसीआर समेत उत्तर भारत में घने कोहरे के कारण यातायात प्रभावित हुआ है। कई उड़ानें और ट्रेनें इसकी चपेट में आई हैं, जिससे यात्रियों को कठिनाइयों का सामना करना पड़ रहा है। मौसम विभाग ने स्थिति को लेकर जानकारी साझा की है।",
+    "keywords": [
+      "समाचार",
+      "कोहरा",
+      "दिल्ली एनसीआर",
+      "मौसम",
+      "यातायात"
+    ],
+    "sourceNote": "Summary based on supplied news source; verify before relying on it.",
+    "sourceTitle": "दिल्ली एनसीआर में घने कोहरे से 70 उड़ानें रद्द, कई ट्रेनें प्रभावित, कश्मीर में अलर्ट - BBC",
+    "sourcePublisher": "BBC",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zbV9iRjgzRVU1QktBb0tMYVpaT1hWX1ZNc09Hc0pucE1HcXJHRFFCa0VUR0swMjFpUThhN1plZ2ZWZ2lVN1VFcFN3Vm5hLXFST2hjRlpmdlc3OHRZ0gFiQVVfeXFMTi04NXR1TkFjRTA1TTVBSnpSUzVDMkxGVjllYkxGczV2WHhhT1VjZnJ2M1JGTWdPczRfbkpGcnhNdTMzSWtIOEFiUTVVSEo2SzNTYk5VcnRaVG5uUU10SnhXaHc?oc=5",
+    "sourceDate": "2026-12-24T20:01:01.000Z",
+    "generatedAt": "2026-12-25T04:37:20.061Z"
+  },
+  {
+    "type": "item",
+    "category": "Bhakti",
     "title": "सच्ची आस्था और आंतरिक शांति का मार्ग",
     "content": "जीवन की आपाधापी में आंतरिक शांति पाना ही सच्ची भक्ति का सार है। जब हम अपने कर्मों को पूरी ईमानदारी और निष्ठा से करते हैं, तो वही ईश्वर की सबसे बड़ी आराधना बन जाती है। मन में सकारात्मकता और दूसरों के प्रति दया का भाव रखना ही पूजा का वास्तविक रूप है।",
     "keywords": [
@@ -365,24 +592,6 @@
   },
   {
     "type": "item",
-    "category": "Jokes",
-    "title": "पार्क की बातचीत",
-    "content": "संतोष: भाई, मैं कल रात से एक बहुत बड़ी पहेली सुलझाने की कोशिश कर रहा हूँ।\nविकास: कौन सी पहेली?\nसंतोष: यही कि मोबाइल की बैटरी 20% पर आने के बाद जितनी तेजी से खत्म होती है, उतनी तेजी से फोन चार्ज क्यों नहीं होता?\nविकास चुपचाप मुस्कुराने लगा।",
-    "keywords": [
-      "चुटकुले",
-      "हास्य",
-      "कॉमेडी",
-      "जोक्स"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-24T04:51:40.882Z"
-  },
-  {
-    "type": "item",
     "category": "Gaming",
     "title": "मोबाइल गेमिंग के दौरान आंखों की सुरक्षा",
     "content": "लंबे समय तक मोबाइल या कंसोल पर गेम खेलते समय बीच-बीच में ब्रेक लेना बेहद जरूरी है। स्क्रीन की चमक को अपने कमरे के प्रकाश के अनुसार समायोजित करें और नीली रोशनी (Blue Light) से बचने वाले चश्मे का उपयोग कर सकते हैं। इससे आंखों में थकान कम होती है।",
@@ -633,25 +842,6 @@
     "sourceUrl": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNS1NOTUlienhmWWRQdDJWR0JXQ0xlVHJ5b0MzN254WndSS3gtMS1idEE2eEJIRGRTbVNCLUhyQVY5WTlqT3A1d2ZJWDVuZjR5cXd0SzNnWTRSZkZJYVpZZE1TODJhZHlEX1U0N0pJcEQ0TWx6MVYySGJVbExESEtpYmJWRXRFS1luVnhlUkJUS1M2Z2loVnFBUW9nUkVHejJYcU9FYVlmOUlRSmVkSUs3ZzNtUkJBM1M4amNqY1VFVFlaa3ZnWGhsVTFlWnJlMVd2WjBhQ0dsejhaRTl1Q2FwUVBaLTN6WU5MRmotb2hYdnFFbnlZcUFaUE92T005S0JLYnRsVExuRFZ0eXhjbklxb25PVFpTWXJ5VEE?oc=5",
     "sourceDate": "2026-12-23T01:28:01.000Z",
     "generatedAt": "2026-12-23T13:05:03.812Z"
-  },
-  {
-    "type": "item",
-    "category": "Bhakti",
-    "title": "मन की शांति का मार्ग",
-    "content": "जीवन की भागदौड़ में सच्ची शांति अंतरमन में ही बसती है। जब हम अपनी सांसों पर ध्यान केंद्रित करते हैं और ईश्वर का स्मरण करते हैं, तो मानसिक उथल-पुथल शांत होने लगती है। नियमित ध्यान और सकारात्मक सोच से जीवन में संतुलन और संतोष की प्राप्ति होती है।",
-    "keywords": [
-      "भक्ति",
-      "शांति",
-      "ध्यान",
-      "सकारात्मकता",
-      "मन"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-23T04:45:48.163Z"
   },
   {
     "type": "item",
@@ -2082,24 +2272,6 @@
       "प्रभु महिमा",
       "गीत",
       "भक्ति"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-19T20:52:03.133Z"
-  },
-  {
-    "type": "item",
-    "category": "Shayari",
-    "title": "वक्त की रफ्तार",
-    "content": "वक्त की रफ्तार से कभी खुद को कम न समझना, आंधियां कितनी भी आएं, दीया जलना न छोड़ना। मंजिलें खुद चलकर पास तुम्हारे आएंगी, बस अपनी मेहनत पर कभी शक न करना।",
-    "keywords": [
-      "शायरी",
-      "प्रेरणा",
-      "वक्त",
-      "मेहनत"
     ],
     "sourceNote": "Original AI-generated content",
     "sourceTitle": "",
@@ -5249,25 +5421,6 @@
   },
   {
     "type": "item",
-    "category": "AI",
-    "title": "दैनिक कार्यों में एआई का व्यावहारिक उपयोग",
-    "content": "आर्टिफिशियल इंटेलिजेंस (AI) आज हमारे रोजमर्रा के कामों को आसान बनाने में मददगार साबित हो रहा है। ईमेल का ड्राफ्ट तैयार करने से लेकर किसी बड़े लेख के मुख्य बिंदुओं को समझने तक, एआई उपकरणों का उपयोग समय बचाता है। हालांकि, यह जरूरी है कि आप आउटपुट की सत्यता की जांच स्वयं करें और इसे केवल सहायक उपकरण के रूप में प्रयोग करें।",
-    "keywords": [
-      "एआई",
-      "तकनीक",
-      "उपयोग",
-      "कृत्रिम बुद्धिमत्ता",
-      "भविष्य"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-05T23:49:57.388Z"
-  },
-  {
-    "type": "item",
     "category": "Jokes",
     "title": "पेंसिल और रबड़ की दोस्ती",
     "content": "पेंसिल ने रबड़ से कहा - यार, तुम बहुत अच्छे हो। जब भी मुझसे लिखने में कोई गलती होती है, तुम उसे तुरंत मिटा देते हो।\nरबड़ मुस्कुराया और बोला - भाई, मैं तेरी गलतियां मिटा तो देता हूं, लेकिन ऐसा करने में मेरा खुद का वजूद थोड़ा-थोड़ा कम हो जाता है।\nइसीलिए जीवन में सोच-समझकर लिखो!",
@@ -5377,149 +5530,5 @@
     "sourceUrl": "",
     "sourceDate": "",
     "generatedAt": "2026-12-05T15:25:45.380Z"
-  },
-  {
-    "type": "item",
-    "category": "Dialogues",
-    "title": "फैसले और रास्ते",
-    "content": "जिंदगी किसी के रोके नहीं रुकती, और वक्त किसी के लिए टिकता नहीं। फैसले हमारे अपने होते हैं, इसलिए उनके नतीजों की जिम्मेदारी भी हमारी ही होनी चाहिए।",
-    "keywords": [
-      "संवाद",
-      "डायलॉग",
-      "जिंदगी",
-      "फैसले"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-05T15:25:45.380Z"
-  },
-  {
-    "type": "item",
-    "category": "Blogs",
-    "title": "डिजिटल युग में एकाग्रता कैसे बनाए रखें",
-    "content": "आज के इस तकनीक-प्रधान समय में स्मार्टफोन और सोशल मीडिया हमारी एकाग्रता को लगातार प्रभावित कर रहे हैं। बिना सोचे-समझे नोटिफिकेशन चेक करने की आदत से बचने के लिए 'डिजिटल डिटॉक्स' का अभ्यास करना फायदेमंद हो सकता है। दिन में कुछ घंटे बिना स्क्रीन के बिताना मानसिक स्वास्थ्य के लिए बहुत आवश्यक है।",
-    "keywords": [
-      "ब्लॉग",
-      "डिजिटल डिटॉक्स",
-      "एकाग्रता",
-      "मानसिक स्वास्थ्य"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-05T15:25:45.381Z"
-  },
-  {
-    "type": "item",
-    "category": "Jokes",
-    "title": "दो दोस्तों की हल्की-फुल्की बातचीत",
-    "content": "पहला दोस्त: यार, मैंने सुना है कि मेहनत करने से किस्मत बदल जाती है। \nदूसरा दोस्त: बिल्कुल सही सुना है भाई, कल मैंने सुबह जल्दी उठकर बहुत मेहनत से पढ़ाई की, तो आज मेरी आंखें खुद-ब-खुद कह रही हैं कि बेटा आराम कर ले!\n(दोनों हंस पड़े)",
-    "keywords": [
-      "चुटीले जोक्स",
-      "हास्य",
-      "मजेदार बातचीत",
-      "मनोरंजन"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-05T15:25:45.381Z"
-  },
-  {
-    "type": "item",
-    "category": "Gaming",
-    "title": "स्ट्रेटेजी गेम्स में बेहतर प्रदर्शन के टिप्स",
-    "content": "किसी भी रणनीति आधारित गेम में सफलता पाने के लिए जल्दबाजी से बचना जरूरी है। खेल की शुरुआत में संसाधन जुटाने पर ध्यान दें और अपनी रक्षात्मक स्थिति मजबूत करें। बिना सोचे-समझे आगे बढ़ने के बजाय प्रतिद्वंद्वी की चालों का अध्ययन करना लंबे समय में फायदेमंद साबित होता है।",
-    "keywords": [
-      "गेमिंग",
-      "रणनीति",
-      "टिप्स",
-      "ईस्पोर्ट्स"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-05T15:25:45.381Z"
-  },
-  {
-    "type": "item",
-    "category": "Vlogs",
-    "title": "वीकेंड व्लॉग बनाने के लिए आकर्षक रूपरेखा",
-    "content": "एक बेहतरीन वीकेंड व्लॉग बनाने के लिए केवल बाहर घूमने जाना जरूरी नहीं है, बल्कि रोजमर्रा की छोटी-छोटी चीजों को रचनात्मक तरीके से दिखाना अधिक महत्वपूर्ण है। सुबह की शुरुआत, अपने पसंदीदा पौधे की देखभाल या कोई नई रेसिपी ट्राई करते हुए फुटेज लें। वीडियो में एक सहज कहानी जैसी संरचना रखें ताकि दर्शक अंत तक जुड़े रहें।",
-    "keywords": [
-      "व्लॉग",
-      "वीडियो निर्माण",
-      "यूट्यूब टिप्स",
-      "कंटेंट आइडिया"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-05T15:25:45.381Z"
-  },
-  {
-    "type": "item",
-    "category": "News",
-    "title": "पंजाब के शहरी निकाय चुनाव में AAP को मिली बंपर जीत, 52 में से 45 सीटों पर कब्जा",
-    "content": "पंजाब के शहरी निकाय चुनाव में आम आदमी पार्टी (AAP) ने शानदार प्रदर्शन करते हुए 52 में से 45 सीटों पर जीत हासिल की है, जबकि भारतीय जनता पार्टी (BJP) को केवल तीन सीटें मिली हैं। इस जीत को लेकर राजनीतिक गलियारों में चर्चा तेज है।",
-    "keywords": [
-      "पंजाब चुनाव",
-      "आम आदमी पार्टी",
-      "शहरी निकाय",
-      "राजनीति"
-    ],
-    "sourceNote": "Summary based on supplied news source; verify before relying on it.",
-    "sourceTitle": "पंजाब के शहरी निकाय चुनाव में AAP को मिली बंपर जीत, 52 में से 45 सीटों पर कब्जा; BJP को मिली सिर्फ तीन सीट - Jagran",
-    "sourcePublisher": "Jagran",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQOW1OZkxFdG9xWXpzcXdSUVpYem12dGNnWE9VNEpucjZVanp2Y1I2NFBaZEE5YUlfZk1yY1BqWU44MnFwbVhiWE1FRFNpZmVTanc4Mzd4eTFyT1d3WWd3dExJZV9JWTBkSlFINkxXeTh6TkhxUWphb3RDUnpaS2tPejh6RzhoVm5BcDhnOUVHTUNpaUhtTGZOVEFYdnZuY25ia1BhT3p5eEJtdUZUZUFvbGhiWDJCMW9CdEFlTlU0aW5IUVBoY2hwOTNDUkY4VEw0d2FnUWRnUXNjS0pPd0JGTEc1eTR1MU0yMlE?oc=5",
-    "sourceDate": "2026-12-05T07:35:00.000Z",
-    "generatedAt": "2026-12-05T15:25:45.381Z"
-  },
-  {
-    "type": "item",
-    "category": "Bhajan",
-    "title": "मन के मंदिर में दीप जलाओ",
-    "content": "मन के मंदिर में दीप जलाओ, प्रभु का गुणगान तुम गाओ। जीवन की इस उलझन में, उनको ही अपना मित्र बनाओ। दुख के बादल छट जाएंगे, सुख के फूल खिल आएंगे, बस तुम अपनी निष्ठा का यह दीपक प्रज्वलित कर जाओ।",
-    "keywords": [
-      "नया भजन",
-      "भक्ति गीत",
-      "प्रभु गुणगान",
-      "मन का मंदिर"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-05T05:58:21.269Z"
-  },
-  {
-    "type": "item",
-    "category": "Blogs",
-    "title": "डिजिटल युग में पढ़ने की आदत कैसे डालें",
-    "content": "आज के इस डिजिटल दौर में जहां हर तरफ स्क्रीन और शॉर्ट-फॉर्म कंटेंट की भरमार है, किताबें पढ़ने की आदत छूटती जा रही है। पुस्तक अध्ययन न केवल हमारे ज्ञान को बढ़ाता है बल्कि हमारी एकाग्रता और कल्पना शक्ति को भी मजबूत करता है। शुरुआत करने के लिए प्रतिदिन केवल दस से पंद्रह मिनट पढ़ने का लक्ष्य रखें। शांत वातावरण चुनें और सोशल मीडिया नोटिफिकेशन को बंद करके अपनी पसंदीदा पुस्तक के साथ समय बिताएं।",
-    "keywords": [
-      "ब्लॉग",
-      "पढ़ने की आदत",
-      "पुस्तक अध्ययन",
-      "डिजिटल युग"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-05T05:58:21.269Z"
   }
 ]
