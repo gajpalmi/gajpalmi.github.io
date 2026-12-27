@@ -2,6 +2,223 @@
   {
     "type": "item",
     "category": "Bhakti",
+    "title": "सच्चे मन की प्रार्थना",
+    "content": "जीवन में जब भी कठिनाइयों का सामना करना पड़े, तो ईश्वर पर अटूट विश्वास रखना चाहिए। सच्ची श्रद्धा और शांत मन से की गई प्रार्थना व्यक्ति को अंदर से मजबूत बनाती है और सही मार्ग दिखाती है।",
+    "keywords": [
+      "भक्ति",
+      "ईश्वर",
+      "प्रार्थना",
+      "विश्वास",
+      "सकारात्मकता"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-27T04:16:42.254Z"
+  },
+  {
+    "type": "item",
+    "category": "Bhajan",
+    "title": "मन मंदिर में ज्योत जगाओ",
+    "content": "मन मंदिर में ज्योत जगाओ, प्रभु का नाम सदा तुम गाओ। दुख के बादल छंट जाएंगे, सुख के दीप जल आएंगे। प्रेम भाव से जीवन जियो, भक्ति का यह अमृत पियो।",
+    "keywords": [
+      "भजन",
+      "प्रभु स्मरण",
+      "भक्ति गीत",
+      "मन की शांति"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-27T04:16:42.254Z"
+  },
+  {
+    "type": "item",
+    "category": "Kirtan",
+    "title": "संध्या बेला का संकीर्तन",
+    "content": "संध्या के समय मिलकर बैठें, प्रेम भाव से भजन गाएं। हरि नाम का संकीर्तन करें, जिससे मन को शांति मिले और चारों ओर सकारात्मक ऊर्जा का संचार हो।",
+    "keywords": [
+      "कीर्तन",
+      "संकीर्तन",
+      "भक्ति संगीत",
+      "शांति"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-27T04:16:42.254Z"
+  },
+  {
+    "type": "item",
+    "category": "Shayari",
+    "title": "वक़्त की रफ्तार",
+    "content": "वक़्त की रफ्तार से जो लोग संभल जाते हैं, वही जिंदगी की मुश्किलों में भी आगे निकल जाते हैं। सपनों को पूरा करने की जिद हो दिल में, तो रास्ते खुद-ब-खुद बन जाते हैं।",
+    "keywords": [
+      "शायरी",
+      "जिंदगी",
+      "संघर्ष",
+      "प्रेरणा"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-27T04:16:42.254Z"
+  },
+  {
+    "type": "item",
+    "category": "Dialogues",
+    "title": "सपनों की उड़ान",
+    "content": "किस्मत के भरोसे बैठने वाले सिर्फ इंतजार करते हैं, और मेहनत करने वाले अपनी तकदीर खुद लिखते हैं। फैसला आपका है कि आपको क्या चुनना है।",
+    "keywords": [
+      "संवाद",
+      "डायलॉग",
+      "मेहनत",
+      "सफलता"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-27T04:16:42.254Z"
+  },
+  {
+    "type": "item",
+    "category": "Knowledge",
+    "title": "समय प्रबंधन के उपाय",
+    "content": "दैनिक जीवन में समय का सही उपयोग करने से तनाव कम होता है और कार्यक्षमता बढ़ती है। अपने दिनभर के कार्यों की एक सूची बनाएं और सबसे जरूरी कामों को पहले प्राथमिकता दें।",
+    "keywords": [
+      "सामान्य ज्ञान",
+      "समय प्रबंधन",
+      "उत्पादकता",
+      "जीवन शैली"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-27T04:16:42.254Z"
+  },
+  {
+    "type": "item",
+    "category": "Blogs",
+    "title": "दैनिक जीवन में सकारात्मक आदतें",
+    "content": "छोटी-छोटी अच्छी आदतें हमारे जीवन को बेहतर बना सकती हैं। सुबह जल्दी उठना, नियमित रूप से कुछ समय पढ़ना और अपने काम के प्रति ईमानदार रहना व्यक्ति को मानसिक रूप से स्वस्थ रखता है।",
+    "keywords": [
+      "ब्लॉग",
+      "सकारात्मक आदतें",
+      "मानसिक स्वास्थ्य",
+      "विकास"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-27T04:16:42.254Z"
+  },
+  {
+    "type": "item",
+    "category": "AI",
+    "title": "दैनिक कार्यों में एआई का उपयोग",
+    "content": "आर्टिफिशियल इंटेलिजेंस (AI) आज के समय में हमारे कई कामों को आसान बना रहा है। लेखन, डेटा संगठन और भाषा अनुवाद जैसे क्षेत्रों में यह एक सहायक उपकरण के रूप में कार्य करता है।",
+    "keywords": [
+      "एआई",
+      "तकनीक",
+      "कृत्रिम बुद्धिमत्ता",
+      "उपयोग"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-27T04:16:42.254Z"
+  },
+  {
+    "type": "item",
+    "category": "Jokes",
+    "title": "पढ़ाई और मस्ती",
+    "content": "पिता: बेटा, तुम परीक्षा में पास हो जाओगे ना? बेटा: पापा, परीक्षा तो मैं पास कर लूंगा, बस शर्त यह है कि मास्टर साहब नंबर देने में कंजूसी न करें!",
+    "keywords": [
+      "चुटीले जोक्स",
+      "हंसी मजाक",
+      "कॉमेडी",
+      "पारिवारिक जोक्स"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-27T04:16:42.254Z"
+  },
+  {
+    "type": "item",
+    "category": "Gaming",
+    "title": "रणनीतिक गेमिंग के टिप्स",
+    "content": "किसी भी ऑनलाइन गेम या लूडो में बेहतर प्रदर्शन के लिए धैर्य और सही चाल जरूरी होती है। बिना सोचे-समझे आगे बढ़ने की बजाय विरोधी की चाल का अध्ययन करें और अपनी रणनीति बनाएं।",
+    "keywords": [
+      "गेमिंग",
+      "रणनीति",
+      "लूडो टिप्स",
+      "खेल"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-27T04:16:42.254Z"
+  },
+  {
+    "type": "item",
+    "category": "Vlogs",
+    "title": "शहर की सुबह का व्लॉग",
+    "content": "अपने व्लॉग की शुरुआत सुबह की ताजी हवा और शहर के शांत पार्कों के दृश्यों से करें। लोगों से छोटी बातचीत जोड़ें और दिनभर की अपनी दिनचर्या को दर्शकों के साथ साझा करें।",
+    "keywords": [
+      "व्लॉग",
+      "वीडियो आइडिया",
+      "दैनिकचर्या",
+      "कंटेंट"
+    ],
+    "sourceNote": "Original AI-generated content",
+    "sourceTitle": "",
+    "sourcePublisher": "GAMEZONE ARENA",
+    "sourceUrl": "",
+    "sourceDate": "",
+    "generatedAt": "2026-12-27T04:16:42.254Z"
+  },
+  {
+    "type": "item",
+    "category": "News",
+    "title": "इजरायली एयरस्ट्राइक में हिजबुल्ला चीफ ऑफ स्टाफ बिलाल ईसा मारा गया",
+    "content": "बेरूत में इजरायली सेना (IDF) की एक बड़ी कार्रवाई के दौरान हिजबुल्ला के चीफ ऑफ स्टाफ बिलाल अबू ईसा को एयरस्ट्राइक में मार गिराया गया है।",
+    "keywords": [
+      "इजरायल",
+      "हिजबुल्ला",
+      "बेरूत",
+      "अंतर्राष्ट्रीय समाचार"
+    ],
+    "sourceNote": "Summary based on supplied news source; verify before relying on it.",
+    "sourceTitle": "इजरायली एयरस्ट्राइक में मारा गया हिजबुल्ला चीफ ऑफ स्टाफ बिलाल ईसा, बेरूत में आईडीएफ की बड़ी कार्रवाई - Jagran",
+    "sourcePublisher": "Jagran",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUnQ1azVUQjFDbDRxUXlZN0M2VnlTeWVmUllxZ2ZlVW9nc3RKQkh0c3NBZ3QtV2tDVS1DcHp6QW9Sbm9IZ0pjeEl3bnZlNWJWTzAyN0twaVVZZTg3eXJjdWxRYVhWZUw1dHZQVTZLUkk1Uk1MbDhqemVvRHo1eTJlUy1qWnRuZW52cXpiOXY2VU5pOVR0TGRnSmlpa1ROa3phMXRON1JwMmlvaV9YSFpQUlJaN3F1M2g3WGRkWTZWLUVJTWll?oc=5",
+    "sourceDate": "2026-12-27T00:00:00.000Z",
+    "generatedAt": "2026-12-27T04:16:42.254Z"
+  },
+  {
+    "type": "item",
+    "category": "Bhakti",
     "title": "मन की शांति का सच्चा मार्ग",
     "content": "जीवन की भागदौड़ में अक्सर हम मानसिक शांति खो देते हैं। सच्ची शांति बाहर की दुनिया में नहीं, बल्कि अपने भीतर झांकने से मिलती है। जब व्यक्ति अपने कर्मों को पूरी निष्ठा और समर्पण के साथ करता है, तो मन स्वतः शांत हो जाता है। ईश्वर पर अटूट विश्वास और वर्तमान में जीने की कला ही मनुष्य को हर परिस्थिति में स्थिर रखती है।",
     "keywords": [
@@ -135,24 +352,6 @@
       "तकनीक",
       "आर्टिफिशियल इंटेलिजेंस",
       "उपयोग"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-26T12:25:25.525Z"
-  },
-  {
-    "type": "item",
-    "category": "Jokes",
-    "title": "पढ़ाई और मस्ती",
-    "content": "टीचर: पप्पू से, 'अगर तुम्हारे पास 10 चॉकलेट हैं और तुम 5 मुझे दे दो, तो तुम्हारे पास क्या बचेगा?'\nपप्पू: 'सर, मेरा दिल और आपकी महानता!'\nटीचर आज तक सोच में डूबे हैं कि नंबर कहां काटें।",
-    "keywords": [
-      "चुटकुले",
-      "हास्य",
-      "कॉमेडी",
-      "फन"
     ],
     "sourceNote": "Original AI-generated content",
     "sourceTitle": "",
@@ -679,25 +878,6 @@
       "हरि गुण",
       "भक्ति",
       "संगीत"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-25T04:37:20.061Z"
-  },
-  {
-    "type": "item",
-    "category": "Shayari",
-    "title": "वक़्त की रफ्तार",
-    "content": "वक़्त की रफ्तार से जो कदम मिला कर चलते हैं, अंधेरे रास्तों में भी वे दीया बन कर जलते हैं। मुश्किलें तो हर मोड़ पर इम्तिहान लेंगी तुम्हारी, जो हौसला न छोड़ें वही मंज़िल को पाते हैं।",
-    "keywords": [
-      "शायरी",
-      "वक़्त",
-      "हौसला",
-      "मंज़िल",
-      "जिंदगी"
     ],
     "sourceNote": "Original AI-generated content",
     "sourceTitle": "",
@@ -3568,25 +3748,6 @@
   },
   {
     "type": "item",
-    "category": "Bhakti",
-    "title": "सच्चे मन की प्रार्थना",
-    "content": "ईश्वर से प्रार्थना करने के लिए किसी दिखावे की आवश्यकता नहीं होती। जब हृदय में पवित्रता और दूसरों के प्रति दया का भाव होता है, तो वह प्रार्थना सीधी परमात्मा तक पहुँचती है। अपने कर्मों को ईमानदारी से करना ही सबसे बड़ी पूजा है।",
-    "keywords": [
-      "भक्ति",
-      "प्रार्थना",
-      "ईश्वर",
-      "सत्य",
-      "आध्यात्मिकता"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-17T12:21:48.409Z"
-  },
-  {
-    "type": "item",
     "category": "Bhajan",
     "title": "मनमोहन की मुरली",
     "content": "बजे रे बाँसुरी गोकुल के द्वार, सुध-बुध खो बैठी सारी ब्रज की बहार। सांवरे की धुन में मन मगन हुआ, जीवन का हर पल पावन हुआ। आओ मिलकर गाएँ हरि का गुणगान, चरणों में अर्पित है मेरा पूरा जहान।",
@@ -3615,25 +3776,6 @@
       "हरि नाम",
       "सत्संग",
       "संगीत"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-17T12:21:48.409Z"
-  },
-  {
-    "type": "item",
-    "category": "Dialogues",
-    "title": "सपनों की उड़ान",
-    "content": "किस्मत के भरोसे बैठने वाले सिर्फ इंतजार करते हैं, और मेहनत करने वाले अपनी तकदीर खुद लिख लेते हैं। फैसला तुम्हारा है कि तुम्हें हाथ पर हाथ धरकर बैठना है या आसमान छूना है।",
-    "keywords": [
-      "संवाद",
-      "डायलॉग",
-      "मेहनत",
-      "सफलता",
-      "प्रेरणा"
     ],
     "sourceNote": "Original AI-generated content",
     "sourceTitle": "",
@@ -3896,24 +4038,6 @@
       "प्रभु वंदना",
       "भक्ति गीत",
       "आस्था"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-16T16:41:00.804Z"
-  },
-  {
-    "type": "item",
-    "category": "Kirtan",
-    "title": "संध्या बेला का संकीर्तन",
-    "content": "आइए मिलकर संध्या के समय सुरों में ईश्वर का गुणगान करें। मिलकर ताली बजाकर नाम जप करने से वातावरण शुद्ध होता है और सकारात्मक ऊर्जा का संचार होता है।",
-    "keywords": [
-      "कीर्तन",
-      "संकीर्तन",
-      "भक्ति संगीत",
-      "नाम जप"
     ],
     "sourceNote": "Original AI-generated content",
     "sourceTitle": "",
@@ -5076,24 +5200,6 @@
   },
   {
     "type": "item",
-    "category": "Blogs",
-    "title": "दैनिक जीवन में सकारात्मक आदतें",
-    "content": "छोटी-छोटी आदतें हमारे जीवन को बड़ा आकार देती हैं। सुबह जल्दी उठना, नियमित रूप से पढ़ना, और सकारात्मक लोगों के साथ समय बिताना हमारे मानसिक स्वास्थ्य को बेहतर बनाता है। आइए आज से ही एक नई अच्छी आदत की शुरुआत करें।",
-    "keywords": [
-      "ब्लॉग",
-      "आदतें",
-      "सकारात्मकता",
-      "जीवनशैली"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-08T01:14:32.851Z"
-  },
-  {
-    "type": "item",
     "category": "Jokes",
     "title": "पेंसिल और रबर की बातचीत",
     "content": "पेंसिल ने रबर से कहा - तुम मेरी हर गलती को मिटा देते हो, इसके बदले तुम्हें क्या मिलता है? रबर ने हंसकर कहा - मैं तुम्हारी गलती सुधारते-सुधारते खुद छोटा होता जाता हूँ।",
@@ -5397,117 +5503,5 @@
     "sourceUrl": "",
     "sourceDate": "",
     "generatedAt": "2026-12-06T23:54:44.199Z"
-  },
-  {
-    "type": "item",
-    "category": "Gaming",
-    "title": "रणनीतिक गेमिंग के लिए महत्वपूर्ण सुझाव",
-    "content": "किसी भी ऑनलाइन या बोर्ड गेम में बेहतर प्रदर्शन के लिए धैर्य और रणनीति सबसे जरूरी हैं। जल्दबाजी में कदम उठाने के बजाय अपने विरोधी की चालों का निरीक्षण करें। इसके अलावा, खेल को केवल मनोरंजन के रूप में लें और नियमित ब्रेक लेते रहें ताकि मानसिक थकान न हो।",
-    "keywords": [
-      "गेमिंग",
-      "रणनीति",
-      "टिप्स",
-      "मनोरंजन"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-06T23:54:44.199Z"
-  },
-  {
-    "type": "item",
-    "category": "Vlogs",
-    "title": "वीकेंड नेचर वॉक व्लॉग की रूपरेखा",
-    "content": "यदि आप अपने अगले व्लॉग की योजना बना रहे हैं, तो 'वीकेंड नेचर वॉक' एक बेहतरीन विषय हो सकता है। वीडियो की शुरुआत किसी शांत पार्क या ट्रेकिंग ट्रेल से करें। रास्ते के प्राकृतिक दृश्यों को दिखाएं और प्रकृति के बीच बिताए गए पलों के अपने अनुभव साझा करें। अंत में दर्शकों से पूछें कि उन्हें प्रकृति के करीब रहना कैसा लगता है।",
-    "keywords": [
-      "व्लॉग",
-      "वीडियो आइडिया",
-      "प्रकृति",
-      "कंटेंट क्रिएशन"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-06T23:54:44.199Z"
-  },
-  {
-    "type": "item",
-    "category": "News",
-    "title": "बलूचिस्तान हमले में भारत को घसीटने पर भड़का MEA, पाकिस्तान को लगाई फटकार",
-    "content": "भारत के विदेश मंत्रालय (MEA) ने बलूचिस्तान में हुए हमले में भारत का नाम घसीटे जाने पर पाकिस्तान को कड़ी फटकार लगाई है। भारत ने दोटूक जवाब देते हुए कहा है कि दूसरों पर उंगली उठाने से पाकिस्तान अपनी नाकामी नहीं छिपा सकता।",
-    "keywords": [
-      "समाचार",
-      "भारत",
-      "पाकिस्तान",
-      "MEA",
-      "बलूचिस्तान"
-    ],
-    "sourceNote": "Summary based on supplied news source; verify before relying on it.",
-    "sourceTitle": "बलूचिस्तान हमले में भारत को घसीटने पर भड़का MEA, पाकिस्तान को लगाई फटकार - India TV Hindi",
-    "sourcePublisher": "India TV Hindi",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNckstZkFGenBJVWpSY2IxN1N4bExUNkVyMUhIUnRJZ0dSczhRNkUtdGJXSVhULUNJbE1QNmJQdVVoQTFaODhXbG1pbFBOOXhRUTR1VzFJY1QyZXNsTDZqSDRNMjJiMFU1cVRFWUhVcTdxZWx2VlYtRi15RnpZRVNwWGw0eWJtQjNKaVF2d0NLTy1wcGlTYzcxcFBjWkVNQkJ4MEF2U1Y0TkVaZWpQLWdUZGtPOU1fYm81c0JIZkxWaEVRNHgzTFZ6V0xhSW5WZw?oc=5",
-    "sourceDate": "2026-12-06T16:10:02.000Z",
-    "generatedAt": "2026-12-06T23:54:44.199Z"
-  },
-  {
-    "type": "item",
-    "category": "Bhajan",
-    "title": "मन मंदिर में दीप जलाओ",
-    "content": "मन मंदिर में दीप जलाओ, प्रभु का नाम सदा तुम गाओ। जीवन की हर उलझन छूटे, जब करुणा की धारा फूटे। सुख हो या दुःख की हो बेला, कभी न तुमको समझेमे अकेला। उस ईश्वर की कृपा से ही, हर सूँ सूनापन बह जाए।",
-    "keywords": [
-      "भजन",
-      "प्रभु सुमिरन",
-      "मन मंदिर",
-      "गीत",
-      "GAMEZONE ARENA"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-06T15:14:18.482Z"
-  },
-  {
-    "type": "item",
-    "category": "Kirtan",
-    "title": "संकीर्तन से सजे जीवन की राह",
-    "content": "आइए मिलकर स्वर से स्वर मिलाएँ और मन के विकारों को दूर भगाएँ। कीर्तन वह माध्यम है जो सामूहिक ऊर्जा को सकारात्मक दिशा देता है। जब कई स्वर मिलकर एक ही धुन में ईश्वर का गुणगान करते हैं, तो वातावरण दिव्यता से भर जाता है और मन को असीम आनंद की प्राप्ति होती है।",
-    "keywords": [
-      "कीर्तन",
-      "संकीर्तन",
-      "ईश्वर गुणगान",
-      "संगीत",
-      "GAMEZONE ARENA"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-06T15:14:18.482Z"
-  },
-  {
-    "type": "item",
-    "category": "Dialogues",
-    "title": "संवाद: जीत और कोशिश",
-    "content": "पहला पात्र: 'हम बार-बार असफल हो रहे हैं, शायद हमें रुक जाना चाहिए।' दूसरा पात्र: 'रुकना हार है, और कोशिश करते रहना अनुभव। जो गिरकर संभलना सीख गया, असल में जीत उसी की है।'",
-    "keywords": [
-      "संवाद",
-      "डायलॉग",
-      "प्रेरणा",
-      "कोशिश",
-      "GAMEZONE ARENA"
-    ],
-    "sourceNote": "Original AI-generated content",
-    "sourceTitle": "",
-    "sourcePublisher": "GAMEZONE ARENA",
-    "sourceUrl": "",
-    "sourceDate": "",
-    "generatedAt": "2026-12-06T15:14:18.482Z"
   }
 ]
